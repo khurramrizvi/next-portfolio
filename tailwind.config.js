@@ -9,48 +9,53 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        // Vercel Geist Design System Colors
         background: {
-          DEFAULT: 'var(--geist-background-primary)',
-          secondary: 'var(--geist-background-secondary)',
+          DEFAULT: 'var(--background)',
         },
-        foreground: 'var(--geist-foreground)',
-        
-        // Geist color scale (1-10)
-        geist: {
-          1: 'var(--geist-color-1)',
-          2: 'var(--geist-color-2)',
-          3: 'var(--geist-color-3)',
-          4: 'var(--geist-color-4)',
-          5: 'var(--geist-color-5)',
-          6: 'var(--geist-color-6)',
-          7: 'var(--geist-color-7)',
-          8: 'var(--geist-color-8)',
-          9: 'var(--geist-color-9)',
-          10: 'var(--geist-color-10)',
+        foreground: 'var(--foreground)',
+        primary: {
+          DEFAULT: 'var(--primary)',
+          active: 'var(--primary-active)',
+          disabled: 'var(--primary-disabled)',
         },
-        
-        // Semantic color mappings
-        border: {
-          DEFAULT: 'var(--geist-color-4)',
-          hover: 'var(--geist-color-5)',
-          active: 'var(--geist-color-6)',
+        ink: 'var(--ink)',
+        body: 'var(--body)',
+        'body-strong': 'var(--body-strong)',
+        muted: {
+          DEFAULT: 'var(--muted)',
+          soft: 'var(--muted-soft)',
         },
-        
-        text: {
-          primary: 'var(--geist-color-10)',
-          secondary: 'var(--geist-color-9)',
+        hairline: {
+          DEFAULT: 'var(--hairline)',
+          soft: 'var(--hairline-soft)',
         },
-        
         surface: {
-          DEFAULT: 'var(--geist-color-1)',
-          hover: 'var(--geist-color-2)',
-          active: 'var(--geist-color-3)',
+          DEFAULT: 'var(--surface-soft)',
+          card: 'var(--surface-card)',
+          'cream-strong': 'var(--surface-cream-strong)',
+          dark: 'var(--surface-dark)',
+          'dark-elevated': 'var(--surface-dark-elevated)',
+          'dark-soft': 'var(--surface-dark-soft)',
+        },
+        accent: {
+          teal: 'var(--accent-teal)',
+          amber: 'var(--accent-amber)',
+        },
+        semantic: {
+          success: 'var(--success)',
+          warning: 'var(--warning)',
+          error: 'var(--error)',
+        },
+        'on-primary': 'var(--on-primary)',
+        'on-dark': {
+          DEFAULT: 'var(--on-dark)',
+          soft: 'var(--on-dark-soft)',
         },
       },
       fontFamily: {
-        'sans': ['Geist', 'Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'Helvetica Neue', 'Arial', 'sans-serif'],
-        'mono': ['Geist Mono', 'ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', 'Liberation Mono', 'Courier New', 'monospace'],
+        'display': ['Cormorant Garamond', 'Times New Roman', 'serif'],
+        'sans': ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'Helvetica Neue', 'Arial', 'sans-serif'],
+        'mono': ['JetBrains Mono', 'ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', 'Liberation Mono', 'Courier New', 'monospace'],
       },
       fontSize: {
         'xs': 'var(--font-size-xs)',
@@ -63,13 +68,15 @@ module.exports = {
         '4xl': 'var(--font-size-4xl)',
         '5xl': 'var(--font-size-5xl)',
         '6xl': 'var(--font-size-6xl)',
+        '7xl': 'var(--font-size-7xl)',
       },
       fontWeight: {
-        'normal': 'var(--font-weight-normal)',
-        'medium': 'var(--font-weight-medium)',
-        'semibold': 'var(--font-weight-semibold)',
+        'normal': '400',
+        'medium': '500',
+        'semibold': '600',
       },
       lineHeight: {
+        'display': 'var(--line-height-display)',
         'tight': 'var(--line-height-tight)',
         'ui': 'var(--line-height-ui)',
         'relaxed': 'var(--line-height-relaxed)',
@@ -89,6 +96,14 @@ module.exports = {
         '20': 'var(--space-20)',
         '24': 'var(--space-24)',
       },
+      borderRadius: {
+        'xs': 'var(--rounded-xs)',
+        'sm': 'var(--rounded-sm)',
+        'md': 'var(--rounded-md)',
+        'lg': 'var(--rounded-lg)',
+        'xl': 'var(--rounded-xl)',
+        'pill': 'var(--rounded-pill)',
+      },
       transitionDuration: {
         'fast': 'var(--duration-fast)',
         'normal': 'var(--duration-normal)',
@@ -98,7 +113,6 @@ module.exports = {
         'fade-in': 'fadeIn 0.6s ease-out forwards',
         'slide-in-up': 'slideInUp 0.6s ease-out forwards',
         'scale-in': 'scaleIn 0.4s ease-out forwards',
-        'breathe': 'breathe 6s ease-in-out infinite',
       },
       keyframes: {
         fadeIn: {
@@ -112,10 +126,6 @@ module.exports = {
         scaleIn: {
           '0%': { opacity: '0', transform: 'scale(0.95)' },
           '100%': { opacity: '1', transform: 'scale(1)' },
-        },
-        breathe: {
-          '0%, 100%': { transform: 'scale(1)' },
-          '50%': { transform: 'scale(1.02)' },
         },
       },
     },

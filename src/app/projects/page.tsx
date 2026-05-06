@@ -94,80 +94,62 @@ export default function Projects() {
   ];
 
   return (
-    <div className="min-h-screen bg-background hero-grid">
+    <div className="min-h-screen bg-[var(--canvas)]">
       <ScrollAnimations />
-      <div className="max-w-6xl mx-auto responsive-padding-x py-16">
+      <div className="max-w-5xl mx-auto responsive-padding-x section-padding">
         {/* Header */}
-        <div className="responsive-margin-y">
-          <h1 className="text-responsive-5xl font-normal text-primary mb-6 animate-slide-up">
+        <div className="mb-16">
+          <h1 className="display-lg text-[var(--ink)] mb-6 animate-slide-up">
             Projects
           </h1>
-          <p className="text-responsive-xl text-secondary max-w-3xl animate-fade-in-scroll">
-            A showcase of products I've built and delivered, demonstrating my ability to 
+          <p className="text-xl text-[var(--body)] max-w-3xl leading-relaxed animate-fade-in-scroll">
+            A showcase of products I&apos;ve built and delivered, demonstrating my ability to
             lead technical teams and create impactful solutions.
           </p>
         </div>
 
-        {/* Projects Grid */}
-        <div className="space-y-12 grid-overlay">
+        {/* Projects */}
+        <div className="space-y-12">
           {projects.map((project, index) => (
-            <div key={project.id} className="border-t border-geist-4 pt-12 first:border-t-0 first:pt-0 animate-on-scroll">
-              <div>
-                <div className="flex flex-col lg:flex-row lg:items-start lg:justify-between mb-6">
-                  <div className="flex-1">
-                    <div className="mb-4">
-                      <h2 className="text-responsive-2xl font-normal text-primary mb-2">{project.title}</h2>
-                      <p className="text-secondary">{project.description}</p>
-                    </div>
-                    
-                    <div className="grid md:grid-cols-2 gap-4 mb-6 text-sm">
-                      <div>
-                        <span className="font-medium text-primary">Role: </span>
-                        <span className="text-secondary">{project.role}</span>
-                      </div>
-                      <div>
-                        <span className="font-medium text-primary">Company: </span>
-                        <span className="text-secondary">{project.company}</span>
-                      </div>
-                      <div>
-                        <span className="font-medium text-primary">Status: </span>
-                        <span className={`px-2 py-1 rounded text-xs font-medium ${
-                          project.status === 'Completed' 
-                            ? 'bg-surface text-geist-8' 
-                            : 'bg-surface text-geist-7'
-                        }`}>
-                          {project.status}
-                        </span>
-                      </div>
-                    </div>
+            <div key={project.id} className="animate-on-scroll">
+              <hr className="hairline mb-12" />
+              <div className="grid md:grid-cols-5 gap-8">
+                <div className="md:col-span-2">
+                  <div className="flex items-start justify-between mb-3">
+                    <h2 className="display-sm text-[var(--ink)]">{project.title}</h2>
+                    <span className={`status-badge ${
+                      project.status === 'Completed' ? 'status-badge-completed' : 'status-badge-development'
+                    }`}>
+                      {project.status}
+                    </span>
+                  </div>
+                  <p className="text-[var(--body)] mb-4">{project.description}</p>
+                  <div className="space-y-1 text-sm text-[var(--muted)]">
+                    <p><span className="font-medium text-[var(--ink)]">Role:</span> {project.role}</p>
+                    <p><span className="font-medium text-[var(--ink)]">Company:</span> {project.company}</p>
                   </div>
                 </div>
 
-                <p className="text-secondary mb-6 leading-relaxed">
-                  {project.longDescription}
-                </p>
+                <div className="md:col-span-3">
+                  <p className="text-[var(--body)] leading-relaxed mb-6">
+                    {project.longDescription}
+                  </p>
 
-                <div className="grid md:grid-cols-2 gap-8">
-                  <div>
-                    <h3 className="font-medium text-primary mb-3">Technologies Used</h3>
+                  <div className="mb-6">
+                    <h3 className="text-sm font-medium text-[var(--ink)] mb-3">Technologies Used</h3>
                     <div className="flex flex-wrap gap-2">
                       {project.technologies.map((tech, techIndex) => (
-                        <span 
-                          key={techIndex}
-                          className="bg-surface text-geist-8 px-3 py-1 rounded text-sm"
-                        >
-                          {tech}
-                        </span>
+                        <span key={techIndex} className="badge-pill">{tech}</span>
                       ))}
                     </div>
                   </div>
-                  
+
                   <div>
-                    <h3 className="font-medium text-primary mb-3">Key Achievements</h3>
+                    <h3 className="text-sm font-medium text-[var(--ink)] mb-3">Key Achievements</h3>
                     <ul className="space-y-2">
                       {project.highlights.map((highlight, highlightIndex) => (
-                        <li key={highlightIndex} className="flex items-start gap-2 text-sm text-secondary">
-                          <span className="w-1.5 h-1.5 bg-geist-6 rounded-full mt-2 flex-shrink-0"></span>
+                        <li key={highlightIndex} className="flex items-start gap-2 text-sm text-[var(--body)]">
+                          <span className="w-1.5 h-1.5 bg-[var(--primary)] rounded-full mt-2 flex-shrink-0"></span>
                           {highlight}
                         </li>
                       ))}
@@ -179,18 +161,16 @@ export default function Projects() {
           ))}
         </div>
 
-        {/* Call to Action */}
-        <div className="mt-16 border-t border-geist-4 pt-16 large-grid animate-on-scroll">
+        {/* CTA */}
+        <div className="mt-16 animate-on-scroll">
+          <hr className="hairline mb-12" />
           <div className="max-w-2xl">
-            <h2 className="text-responsive-2xl font-normal text-primary mb-4 animate-text-reveal">Interested in Working Together?</h2>
-            <p className="text-secondary mb-6 animate-text-reveal">
-              I'm always excited to take on new challenges and build products that make a difference. 
-              Let's discuss how we can create something amazing together.
+            <h2 className="display-sm text-[var(--ink)] mb-4">Interested in Working Together?</h2>
+            <p className="text-[var(--body)] mb-6 leading-relaxed">
+              I&apos;m always excited to take on new challenges and build products that make a difference.
+              Let&apos;s discuss how we can create something amazing together.
             </p>
-            <a 
-              href="/contact" 
-              className="btn btn-primary animate-scale-in-scroll"
-            >
+            <a href="/contact" className="btn btn-primary">
               Get In Touch
             </a>
           </div>

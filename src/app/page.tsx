@@ -1,4 +1,3 @@
-import ThreeDAvater from '@/components/3dAvatar';
 import Link from 'next/link';
 import ScrollAnimations from '@/components/ScrollAnimations';
 import type { Metadata } from 'next';
@@ -43,128 +42,130 @@ export const metadata: Metadata = {
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-transparent">
+    <div className="min-h-screen bg-[var(--canvas)]">
       <ScrollAnimations />
-      {/* Hero Section */}
-      <section className="hero-grid responsive-padding-x" style={{ 
-        paddingTop: 'calc(var(--space-20) + var(--space-12))', 
-        paddingBottom: 'var(--space-20)'
-      }}>
+
+      {/* Hero Section - Editorial style */}
+      <section className="section-padding responsive-padding-x">
         <div className="max-w-4xl mx-auto">
-          <div style={{ display: 'flex', flexDirection: 'column', gap: 'var(--space-12)' }}>
-            {/* Main headline with staggered animation */}
-            <div className="animate-fade-in">
-              <h1 className="text-responsive-6xl font-semibold text-primary" style={{
-                letterSpacing: '-0.02em',
-                marginBottom: 'var(--space-6)'
-              }}>
-                Product Manager
-                <span className="block text-responsive-3xl font-normal text-secondary" style={{
-                  marginTop: 'var(--space-4)',
-                  letterSpacing: '-0.01em'
-                }}>
-                  & Software Engineer
-                </span>
-              </h1>
-            </div>
-            
-            {/* Supporting text with delayed animation */}
-            <div className="animate-fade-in animate-delay-200">
-              <p className="text-responsive-xl text-secondary max-w-2xl" style={{
-                marginTop: 'var(--space-8)'
-              }}>
-                7+ years of experience in tech, delivering products from concept to launch. 
-                Recently promoted to Product Manager with a strong technical foundation.
-              </p>
-            </div>
-            
-            {/* Call-to-action buttons with further delayed animation */}
-            <div className="animate-fade-in animate-delay-400" style={{
-              display: 'flex',
-              alignItems: 'center',
-              gap: 'var(--space-4)',
-              marginTop: 'var(--space-8)'
-            }}>
-              <Link 
-                href="/contact" 
-                className="btn btn-primary"
-              >
-                Resume
-              </Link>
-              <Link 
-                href="/projects" 
-                className="btn btn-secondary"
-              >
-                Projects
-              </Link>
-            </div>
+          <div className="animate-fade-in">
+            <h1 className="display-xl text-[var(--ink)] mb-6">
+              Product Manager
+              <span className="block display-lg text-[var(--body)] mt-4">
+                & Software Engineer
+              </span>
+            </h1>
+          </div>
+
+          <div className="animate-fade-in animate-delay-200">
+            <p className="text-xl text-[var(--body)] max-w-2xl leading-relaxed mb-8">
+              7+ years of experience in tech, delivering products from concept to launch.
+              Recently promoted to Product Manager with a strong technical foundation.
+            </p>
+          </div>
+
+          <div className="animate-fade-in animate-delay-400 flex items-center gap-4">
+            <Link href="/contact" className="btn btn-primary">
+              Resume
+            </Link>
+            <Link href="/projects" className="btn btn-secondary">
+              Projects
+            </Link>
           </div>
         </div>
       </section>
 
-      {/* About Me Section */}
-      <section className="py-20 responsive-padding-x border-t border-geist-4 grid-overlay">
+      <hr className="hairline max-w-4xl mx-auto" />
+
+      {/* About Section */}
+      <section className="section-padding responsive-padding-x">
         <div className="max-w-4xl mx-auto">
           <div className="space-y-12">
-            <h2 className="text-responsive-4xl font-normal text-primary animate-slide-up">About</h2>
-            
+            <h2 className="display-md text-[var(--ink)] animate-slide-up">About</h2>
+
             <div className="space-y-6 animate-group">
-              <p className="text-responsive-xl text-secondary leading-relaxed animate-stagger">
-                 With 7+ years in the tech industry, I've evolved from a passionate 
-                 developer to a Product Manager who understands both the technical 
-                 and business sides of product development.
-               </p>
-              
-              <p className="text-responsive-xl text-secondary leading-relaxed animate-stagger">
-                My technical journey spans Flutter development for mobile & web, 
-                React/NextJS for modern web applications, and backend development. 
-                I've successfully delivered multiple projects from conception to launch.
+              <p className="text-lg text-[var(--body)] leading-relaxed animate-stagger">
+                With 7+ years in the tech industry, I&apos;ve evolved from a passionate
+                developer to a Product Manager who understands both the technical
+                and business sides of product development.
               </p>
-              
-              <p className="text-responsive-xl text-secondary leading-relaxed animate-stagger">
-                 Recently promoted to Product Manager, I leverage my technical background 
-                 to bridge the gap between engineering teams and business objectives, 
-                 ensuring products are both technically sound and market-ready.
-               </p>
+
+              <p className="text-lg text-[var(--body)] leading-relaxed animate-stagger">
+                My technical journey spans Flutter development for mobile & web,
+                React/NextJS for modern web applications, and backend development.
+                I&apos;ve successfully delivered multiple projects from conception to launch.
+              </p>
+
+              <p className="text-lg text-[var(--body)] leading-relaxed animate-stagger">
+                Recently promoted to Product Manager, I leverage my technical background
+                to bridge the gap between engineering teams and business objectives,
+                ensuring products are both technically sound and market-ready.
+              </p>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Skills Section */}
-      <section className="max-w-4xl mx-auto responsive-padding-x py-20 border-t border-geist-4 large-grid">
-        <div className="space-y-12">
-          <h2 className="text-responsive-4xl font-normal text-primary animate-slide-up">Skills</h2>
-          
-          <div className="responsive-grid skill-cards-container animate-on-scroll">
-            <div className="skill-card" tabIndex={0}>
-              <h3 className="skill-card-title">Mobile & Web Development</h3>
-              <p className="skill-card-description">Cross-platform development with Flutter and modern web technologies</p>
-              <div className="skill-card-tags">
-                <span className="skill-card-tag">Flutter</span>
-                <span className="skill-card-tag">Mobile Apps</span>
-                <span className="skill-card-tag">Web Apps</span>
+      <hr className="hairline max-w-4xl mx-auto" />
+
+      {/* Skills Section - Feature Cards */}
+      <section className="section-padding responsive-padding-x">
+        <div className="max-w-4xl mx-auto">
+          <div className="space-y-12">
+            <h2 className="display-md text-[var(--ink)] animate-slide-up">Skills</h2>
+
+            <div className="grid md:grid-cols-3 gap-6 animate-on-scroll">
+              <div className="skill-card" tabIndex={0}>
+                <h3 className="skill-card-title">Mobile & Web Development</h3>
+                <p className="skill-card-description">Cross-platform development with Flutter and modern web technologies</p>
+                <div className="skill-card-tags">
+                  <span className="skill-card-tag">Flutter</span>
+                  <span className="skill-card-tag">Mobile Apps</span>
+                  <span className="skill-card-tag">Web Apps</span>
+                </div>
+              </div>
+
+              <div className="skill-card" tabIndex={0}>
+                <h3 className="skill-card-title">Full-Stack Development</h3>
+                <p className="skill-card-description">Frontend expertise with React/NextJS and backend development experience</p>
+                <div className="skill-card-tags">
+                  <span className="skill-card-tag">React</span>
+                  <span className="skill-card-tag">NextJS</span>
+                  <span className="skill-card-tag">Backend</span>
+                </div>
+              </div>
+
+              <div className="skill-card" tabIndex={0}>
+                <h3 className="skill-card-title">Product & Strategy</h3>
+                <p className="skill-card-description">Product management and strategic thinking</p>
+                <div className="skill-card-tags">
+                  <span className="skill-card-tag">Product Strategy</span>
+                  <span className="skill-card-tag">Leadership</span>
+                </div>
               </div>
             </div>
-            
-            <div className="skill-card" tabIndex={0}>
-              <h3 className="skill-card-title">Full-Stack Development</h3>
-              <p className="skill-card-description">Frontend expertise with React/NextJS and backend development experience</p>
-              <div className="skill-card-tags">
-                <span className="skill-card-tag">React</span>
-                <span className="skill-card-tag">NextJS</span>
-                <span className="skill-card-tag">Backend</span>
-              </div>
-            </div>
-            
-            <div className="skill-card" tabIndex={0}>
-              <h3 className="skill-card-title">Product & Strategy</h3>
-              <p className="skill-card-description">Product management and strategic thinking</p>
-              <div className="skill-card-tags">
-                <span className="skill-card-tag">Product Strategy</span>
-                <span className="skill-card-tag">Leadership</span>
-              </div>
-            </div>
+          </div>
+        </div>
+      </section>
+
+      <hr className="hairline max-w-4xl mx-auto" />
+
+      {/* CTA Band */}
+      <section className="section-padding responsive-padding-x">
+        <div className="max-w-4xl mx-auto">
+          <div className="cta-band text-center animate-on-scroll">
+            <h2 className="display-sm text-[var(--on-primary)] mb-4">
+              Let&apos;s build something together
+            </h2>
+            <p className="text-[var(--on-primary)] opacity-90 mb-6 max-w-lg mx-auto">
+              I&apos;m always open to discussing new opportunities and innovative projects.
+            </p>
+            <Link
+              href="/contact"
+              className="btn bg-white text-[var(--primary)] hover:bg-[var(--surface-soft)] border-none font-medium"
+            >
+              Get In Touch
+            </Link>
           </div>
         </div>
       </section>

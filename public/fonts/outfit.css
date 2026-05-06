@@ -1,48 +1,42 @@
-/* Outfit Font Stack */
-/* Using Outfit font with appropriate fallbacks */
+/* Typography Stack */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
 
 :root {
-  --outfit-font-stack: 
-    'Outfit',
-    'Source Sans Pro',
-    'Roboto',
+  --display-font-stack: 
+    'Cormorant Garamond',
+    'Times New Roman',
+    serif;
+  
+  --body-font-stack: 
+    'Inter',
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    Roboto,
     'Helvetica Neue',
-    'Arial',
+    Arial,
     sans-serif;
+  
+  --code-font-stack:
+    'JetBrains Mono',
+    'ui-monospace',
+    'SFMono-Regular',
+    'Menlo',
+    'Monaco',
+    'Consolas',
+    'Liberation Mono',
+    'Courier New',
+    monospace;
 }
 
-/* Import Outfit font from Google Fonts */
-@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100;200;300;400;500;600;700;800;900&display=swap');
-
-/* Fallback font definitions for better cross-platform support */
-body, 
-* {
-  font-family: var(--outfit-font-stack);
-}
-
-/* Ensure consistent font rendering */
-* {
+body {
+  font-family: var(--body-font-stack);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   text-rendering: optimizeLegibility;
-  font-feature-settings: 'kern' 1, 'liga' 1;
 }
 
-/* Typography improvements for Outfit */
 h1, h2, h3, h4, h5, h6 {
-  font-family: var(--outfit-font-stack);
-  font-weight: 700;
-  letter-spacing: -0.025em;
-}
-
-p, span, div {
-  font-family: var(--outfit-font-stack);
+  font-family: var(--display-font-stack);
   font-weight: 400;
-  line-height: 1.6;
-}
-
-/* Button and interactive elements */
-button, .btn, a {
-  font-family: var(--outfit-font-stack);
-  font-weight: 500;
 }
