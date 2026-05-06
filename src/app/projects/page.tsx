@@ -96,13 +96,13 @@ export default function Projects() {
   return (
     <div className="min-h-screen bg-background hero-grid">
       <ScrollAnimations />
-      <div className="max-w-6xl mx-auto px-6 py-16">
+      <div className="max-w-6xl mx-auto responsive-padding-x py-16">
         {/* Header */}
-        <div className="mb-16">
-          <h1 className="text-4xl md:text-5xl font-normal text-primary mb-6">
+        <div className="responsive-margin-y">
+          <h1 className="text-responsive-5xl font-normal text-primary mb-6 animate-slide-up">
             Projects
           </h1>
-          <p className="text-xl text-secondary max-w-3xl">
+          <p className="text-responsive-xl text-secondary max-w-3xl animate-fade-in-scroll">
             A showcase of products I've built and delivered, demonstrating my ability to 
             lead technical teams and create impactful solutions.
           </p>
@@ -111,12 +111,12 @@ export default function Projects() {
         {/* Projects Grid */}
         <div className="space-y-12 grid-overlay">
           {projects.map((project, index) => (
-            <div key={project.id} className="border-t border-geist-4 pt-12 first:border-t-0 first:pt-0">
+            <div key={project.id} className="border-t border-geist-4 pt-12 first:border-t-0 first:pt-0 animate-on-scroll">
               <div>
                 <div className="flex flex-col lg:flex-row lg:items-start lg:justify-between mb-6">
                   <div className="flex-1">
                     <div className="mb-4">
-                      <h2 className="text-2xl font-normal text-primary mb-2">{project.title}</h2>
+                      <h2 className="text-responsive-2xl font-normal text-primary mb-2">{project.title}</h2>
                       <p className="text-secondary">{project.description}</p>
                     </div>
                     
@@ -180,16 +180,16 @@ export default function Projects() {
         </div>
 
         {/* Call to Action */}
-        <div className="mt-16 border-t border-geist-4 pt-16 large-grid">
+        <div className="mt-16 border-t border-geist-4 pt-16 large-grid animate-on-scroll">
           <div className="max-w-2xl">
-            <h2 className="text-2xl font-normal text-primary mb-4">Interested in Working Together?</h2>
-            <p className="text-secondary mb-6">
+            <h2 className="text-responsive-2xl font-normal text-primary mb-4 animate-text-reveal">Interested in Working Together?</h2>
+            <p className="text-secondary mb-6 animate-text-reveal">
               I'm always excited to take on new challenges and build products that make a difference. 
               Let's discuss how we can create something amazing together.
             </p>
             <a 
               href="/contact" 
-              className="inline-block bg-geist-10 text-background px-6 py-2 rounded font-medium hover:bg-geist-8 transition-colors"
+              className="btn btn-primary animate-scale-in-scroll"
             >
               Get In Touch
             </a>

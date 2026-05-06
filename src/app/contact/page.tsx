@@ -76,22 +76,22 @@ const socialLinks = [
   return (
     <div className="min-h-screen bg-background hero-grid">
       <ScrollAnimations />
-      <div className="max-w-4xl mx-auto px-6 py-16">
+      <div className="max-w-4xl mx-auto responsive-padding-x py-16">
         {/* Header */}
-        <div className="mb-16">
-          <h1 className="text-4xl md:text-5xl font-normal text-primary mb-6">
+        <div className="responsive-margin-y">
+          <h1 className="text-responsive-5xl font-normal text-primary mb-6 animate-slide-up">
             Contact
           </h1>
-          <p className="text-xl text-secondary max-w-3xl">
+          <p className="text-responsive-xl text-secondary max-w-3xl animate-fade-in-scroll">
             I'm always interested in discussing new opportunities, innovative projects, 
             and ways to create impactful products together.
           </p>
         </div>
 
         {/* Contact Cards */}
-        <div className="grid md:grid-cols-2 gap-8 mb-16 grid-overlay">
-          <div className="border border-geist-4 rounded p-8">
-            <h2 className="text-2xl font-normal text-primary mb-6">Get In Touch</h2>
+        <div className="responsive-grid responsive-margin-y grid-overlay animate-group">
+          <div className="border border-geist-4 rounded responsive-padding animate-stagger">
+            <h2 className="text-responsive-2xl font-normal text-primary mb-6">Get In Touch</h2>
             <div className="space-y-4 text-secondary">
               <p>
                 Whether you're looking for a Product Manager who can bridge the gap between 
@@ -111,8 +111,8 @@ const socialLinks = [
             </div>
           </div>
 
-          <div className="border border-geist-4 rounded p-8">
-            <h2 className="text-2xl font-normal text-primary mb-6">Current Status</h2>
+          <div className="border border-geist-4 rounded responsive-padding animate-stagger">
+            <h2 className="text-responsive-2xl font-normal text-primary mb-6">Current Status</h2>
             <div className="space-y-4 text-secondary">
               <div className="flex items-center gap-3">
                 <div className="w-3 h-3 bg-geist-6 rounded-full"></div>
@@ -134,16 +134,17 @@ const socialLinks = [
         </div>
 
         {/* Social Links */}
-        <div className="border border-geist-4 rounded p-8 mb-16 large-grid">
-          <h2 className="text-2xl font-normal text-primary mb-8">Find Me Online</h2>
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="border border-geist-4 rounded responsive-padding responsive-margin-y large-grid animate-on-scroll">
+          <h2 className="text-responsive-2xl font-normal text-primary mb-8">Find Me Online</h2>
+          <div className="responsive-grid">
             {socialLinks.map((link, index) => (
               <a
                 key={index}
                 href={link.href}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group border border-geist-4 rounded p-6 text-center hover:border-geist-5 transition-colors"
+                className="group border border-geist-4 rounded responsive-padding text-center hover:border-geist-5 transition-colors animate-scale-in-scroll"
+                style={{ animationDelay: `${index * 100}ms` }}
               >
                 <div className="text-3xl mb-3 flex justify-center text-primary">{link.icon}</div>
                 <h3 className="font-medium text-primary mb-2 group-hover:text-secondary transition-colors">
@@ -156,8 +157,8 @@ const socialLinks = [
         </div>
 
         {/* Contact Form */}
-        <div className="border border-geist-4 rounded p-8 grid-overlay">
-          <h2 className="text-2xl font-normal text-primary mb-6">Send a Message</h2>
+        <div className="border border-geist-4 rounded responsive-padding grid-overlay animate-on-scroll">
+          <h2 className="text-responsive-2xl font-normal text-primary mb-6">Send a Message</h2>
           <form className="space-y-6">
             <div className="grid md:grid-cols-2 gap-6">
               <div>
@@ -211,7 +212,7 @@ const socialLinks = [
             </div>
             <button
               type="submit"
-              className="w-full bg-geist-10 text-background py-3 px-6 rounded font-medium hover:bg-geist-8 transition-colors"
+              className="btn btn-primary btn-full"
             >
               Send Message
             </button>

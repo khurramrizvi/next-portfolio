@@ -46,29 +46,54 @@ export default function Home() {
     <div className="min-h-screen bg-transparent">
       <ScrollAnimations />
       {/* Hero Section */}
-      <section className="pt-32 pb-20 px-6 hero-grid">
+      <section className="hero-grid responsive-padding-x" style={{ 
+        paddingTop: 'calc(var(--space-20) + var(--space-12))', 
+        paddingBottom: 'var(--space-20)'
+      }}>
         <div className="max-w-4xl mx-auto">
-          <div className="space-y-8">
+          <div style={{ display: 'flex', flexDirection: 'column', gap: 'var(--space-12)' }}>
+            {/* Main headline with staggered animation */}
             <div className="animate-fade-in">
-              <h1 className="text-6xl lg:text-7xl font-normal text-primary leading-tight tracking-tight">
+              <h1 className="text-responsive-6xl font-semibold text-primary" style={{
+                letterSpacing: '-0.02em',
+                marginBottom: 'var(--space-6)'
+              }}>
                 Product Manager
+                <span className="block text-responsive-3xl font-normal text-secondary" style={{
+                  marginTop: 'var(--space-4)',
+                  letterSpacing: '-0.01em'
+                }}>
+                  & Software Engineer
+                </span>
               </h1>
-              <p className="text-xl text-secondary mt-4 max-w-2xl">
+            </div>
+            
+            {/* Supporting text with delayed animation */}
+            <div className="animate-fade-in animate-delay-200">
+              <p className="text-responsive-xl text-secondary max-w-2xl" style={{
+                marginTop: 'var(--space-8)'
+              }}>
                 7+ years of experience in tech, delivering products from concept to launch. 
                 Recently promoted to Product Manager with a strong technical foundation.
               </p>
             </div>
             
-            <div className="flex items-center gap-4 animate-fade-in animate-delay-200">
+            {/* Call-to-action buttons with further delayed animation */}
+            <div className="animate-fade-in animate-delay-400" style={{
+              display: 'flex',
+              alignItems: 'center',
+              gap: 'var(--space-4)',
+              marginTop: 'var(--space-8)'
+            }}>
               <Link 
                 href="/contact" 
-                className="bg-geist-10 text-background px-6 py-3 rounded-md font-medium hover:bg-geist-8 transition-colors"
+                className="btn btn-primary"
               >
                 Resume
               </Link>
               <Link 
                 href="/projects" 
-                className="border border-geist-4 text-primary px-6 py-3 rounded-md font-medium hover:bg-surface transition-colors"
+                className="btn btn-secondary"
               >
                 Projects
               </Link>
@@ -78,25 +103,25 @@ export default function Home() {
       </section>
 
       {/* About Me Section */}
-      <section className="py-20 px-6 border-t border-geist-4 grid-overlay">
+      <section className="py-20 responsive-padding-x border-t border-geist-4 grid-overlay">
         <div className="max-w-4xl mx-auto">
           <div className="space-y-12">
-            <h2 className="text-4xl font-normal text-primary animate-on-scroll">About</h2>
+            <h2 className="text-responsive-4xl font-normal text-primary animate-slide-up">About</h2>
             
-            <div className="space-y-6 animate-on-scroll">
-              <p className="text-lg text-secondary leading-relaxed">
+            <div className="space-y-6 animate-group">
+              <p className="text-responsive-xl text-secondary leading-relaxed animate-stagger">
                  With 7+ years in the tech industry, I've evolved from a passionate 
                  developer to a Product Manager who understands both the technical 
                  and business sides of product development.
                </p>
               
-              <p className="text-lg text-secondary leading-relaxed">
+              <p className="text-responsive-xl text-secondary leading-relaxed animate-stagger">
                 My technical journey spans Flutter development for mobile & web, 
                 React/NextJS for modern web applications, and backend development. 
                 I've successfully delivered multiple projects from conception to launch.
               </p>
               
-              <p className="text-lg text-secondary leading-relaxed">
+              <p className="text-responsive-xl text-secondary leading-relaxed animate-stagger">
                  Recently promoted to Product Manager, I leverage my technical background 
                  to bridge the gap between engineering teams and business objectives, 
                  ensuring products are both technically sound and market-ready.
@@ -107,37 +132,37 @@ export default function Home() {
       </section>
 
       {/* Skills Section */}
-      <section className="max-w-4xl mx-auto px-6 py-20 border-t border-geist-4 large-grid">
+      <section className="max-w-4xl mx-auto responsive-padding-x py-20 border-t border-geist-4 large-grid">
         <div className="space-y-12">
-          <h2 className="text-4xl font-normal text-primary animate-on-scroll">Skills</h2>
+          <h2 className="text-responsive-4xl font-normal text-primary animate-slide-up">Skills</h2>
           
-          <div className="grid md:grid-cols-3 gap-6">
-            <div className="border border-geist-4 rounded-lg p-6 animate-on-scroll hover:border-geist-5 transition-colors">
-              <h3 className="text-lg font-medium text-primary mb-3">Mobile & Web Development</h3>
-              <p className="text-secondary mb-4 text-sm">Cross-platform development with Flutter and modern web technologies</p>
-              <div className="flex flex-wrap gap-2">
-                <span className="bg-surface text-geist-8 px-2 py-1 rounded text-xs">Flutter</span>
-                <span className="bg-surface text-geist-8 px-2 py-1 rounded text-xs">Mobile Apps</span>
-                <span className="bg-surface text-geist-8 px-2 py-1 rounded text-xs">Web Apps</span>
+          <div className="responsive-grid skill-cards-container animate-on-scroll">
+            <div className="skill-card" tabIndex={0}>
+              <h3 className="skill-card-title">Mobile & Web Development</h3>
+              <p className="skill-card-description">Cross-platform development with Flutter and modern web technologies</p>
+              <div className="skill-card-tags">
+                <span className="skill-card-tag">Flutter</span>
+                <span className="skill-card-tag">Mobile Apps</span>
+                <span className="skill-card-tag">Web Apps</span>
               </div>
             </div>
             
-            <div className="border border-geist-4 rounded-lg p-6 animate-on-scroll hover:border-geist-5 transition-colors animate-delay-200">
-              <h3 className="text-lg font-medium text-primary mb-3">Full-Stack Development</h3>
-              <p className="text-secondary mb-4 text-sm">Frontend expertise with React/NextJS and backend development experience</p>
-              <div className="flex flex-wrap gap-2">
-                <span className="bg-surface text-geist-8 px-2 py-1 rounded text-xs">React</span>
-                <span className="bg-surface text-geist-8 px-2 py-1 rounded text-xs">NextJS</span>
-                <span className="bg-surface text-geist-8 px-2 py-1 rounded text-xs">Backend</span>
+            <div className="skill-card" tabIndex={0}>
+              <h3 className="skill-card-title">Full-Stack Development</h3>
+              <p className="skill-card-description">Frontend expertise with React/NextJS and backend development experience</p>
+              <div className="skill-card-tags">
+                <span className="skill-card-tag">React</span>
+                <span className="skill-card-tag">NextJS</span>
+                <span className="skill-card-tag">Backend</span>
               </div>
             </div>
             
-            <div className="border border-geist-4 rounded-lg p-6 animate-on-scroll hover:border-geist-5 transition-colors animate-delay-400">
-              <h3 className="text-lg font-medium text-primary mb-3">Product & Strategy</h3>
-              <p className="text-secondary mb-4 text-sm">Product management and strategic thinking</p>
-              <div className="flex flex-wrap gap-2">
-                <span className="bg-surface text-geist-8 px-2 py-1 rounded text-xs">Product Strategy</span>
-                <span className="bg-surface text-geist-8 px-2 py-1 rounded text-xs">Leadership</span>
+            <div className="skill-card" tabIndex={0}>
+              <h3 className="skill-card-title">Product & Strategy</h3>
+              <p className="skill-card-description">Product management and strategic thinking</p>
+              <div className="skill-card-tags">
+                <span className="skill-card-tag">Product Strategy</span>
+                <span className="skill-card-tag">Leadership</span>
               </div>
             </div>
           </div>
