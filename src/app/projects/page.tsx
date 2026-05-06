@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     "Jai Kisan Apps"
   ],
   openGraph: {
-    title: "Projects | Khurram Rizvi Portfolio",
+    title: "Projects — Khurram Rizvi",
     description: "Explore my portfolio of mobile and web development projects. From InfoProfile social media platform to Bharat Khata lending solution - showcasing Flutter, React, and NextJS expertise.",
     url: "https://khurramrizvipm.netlify.app/projects",
     images: [
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Projects | Khurram Rizvi Portfolio",
+    title: "Projects — Khurram Rizvi",
     description: "Explore my portfolio of mobile and web development projects showcasing Flutter, React, and NextJS expertise.",
     images: ["https://khurramrizvipm.netlify.app/og-projects.png"],
   },
@@ -94,113 +94,95 @@ export default function Projects() {
   ];
 
   return (
-    <div className="min-h-screen bg-[var(--canvas)]">
+    <div>
       <ScrollAnimations />
 
-      {/* Hero Section */}
-      <section className="section-padding responsive-padding-x">
-        <div className="max-w-4xl mx-auto">
+      {/* Light Tile — Hero */}
+      <section className="product-tile product-tile-light">
+        <div className="max-w-3xl mx-auto responsive-padding-x">
           <div className="animate-fade-in">
-            <h1 className="display-xl text-[var(--ink)] my-6">
-              Projects
-            </h1>
-            <h2 className="display-lg text-[var(--body)] my-8">
+            <h1 className="hero-display text-[var(--ink)] mb-4">Projects</h1>
+            <p className="product-tile-subtitle text-[var(--ink)]">
               Products I&apos;ve Built &amp; Delivered
-            </h2>
+            </p>
           </div>
-
           <div className="animate-fade-in animate-delay-200">
-            <p className="text-xl text-[var(--body)] max-w-2xl leading-relaxed my-10">
+            <p className="lead-text text-[var(--body)] max-w-xl mx-auto mb-10">
               A showcase of products I&apos;ve built and delivered, demonstrating my ability to
               lead technical teams and create impactful solutions.
             </p>
           </div>
-
-          <div className="animate-fade-in animate-delay-400 flex items-center gap-4">
-            <a href="/contact" className="btn btn-primary">
-              Get In Touch
-            </a>
-            <a href="/about" className="btn btn-secondary">
-              About Me
-            </a>
+          <div className="animate-fade-in animate-delay-400 flex items-center justify-center gap-4">
+            <a href="/contact" className="btn btn-primary">Get In Touch</a>
+            <a href="/about" className="btn btn-secondary">About Me</a>
           </div>
         </div>
       </section>
 
-      <hr className="hairline mx-auto" />
-
-      <div className="max-w-5xl mx-auto responsive-padding-x section-padding">
-
-        {/* Projects */}
-        <div className="space-y-12">
-          {projects.map((project, index) => (
-            <div key={project.id} className="animate-on-scroll">
-              {index !== 0 && <hr className="hairline my-12"/>}
-              <div className="grid md:grid-cols-5 gap-8">
-                <div className="md:col-span-2">
-                  <div className="flex items-start justify-between my-6">
-                    <h2 className="display-sm text-[var(--ink)]">{project.title}</h2>
-                    <span className={`status-badge ${
-                      project.status === 'Completed' ? 'status-badge-completed' : 'status-badge-development'
-                    }`}>
-                      {project.status}
-                    </span>
-                  </div>
-                  <p className="text-[var(--body)] my-4">{project.description}</p>
-                  <div className="space-y-1 text-sm text-[var(--muted)]">
-                    <p><span className="font-medium text-[var(--ink)]">Role:</span> {project.role}</p>
-                    <p><span className="font-medium text-[var(--ink)]">Company:</span> {project.company}</p>
-                  </div>
-                </div>
-
-                <div className="md:col-span-3">
-                  <p className="text-[var(--body)] leading-relaxed my-6">
-                    {project.longDescription}
-                  </p>
-
-                  <div className="my-6">
-                    <h3 className="text-sm font-medium text-[var(--ink)] my-3">Technologies Used</h3>
-                    <div className="flex flex-wrap gap-2">
-                      {project.technologies.map((tech, techIndex) => (
-                        <span key={techIndex} className="badge-pill">{tech}</span>
-                      ))}
+      {/* Parchment Tile — Projects List */}
+      <section className="product-tile product-tile-parchment">
+        <div className="max-w-4xl mx-auto responsive-padding-x text-left">
+          <div className="space-y-12">
+            {projects.map((project) => (
+              <div key={project.id} className="animate-on-scroll">
+                <div className="grid md:grid-cols-5 gap-8">
+                  <div className="md:col-span-2">
+                    <div className="flex items-start justify-between mb-3">
+                      <h2 className="display-md text-[var(--ink)]">{project.title}</h2>
+                      <span className="status-badge">{project.status}</span>
+                    </div>
+                    <p className="text-sm text-[var(--ink-muted-80)] mb-4" style={{ lineHeight: '1.47' }}>{project.description}</p>
+                    <div className="space-y-1 text-sm text-[var(--ink-muted-48)]">
+                      <p><span className="font-semibold text-[var(--ink)]" style={{ fontWeight: 600 }}>Role:</span> {project.role}</p>
+                      <p><span className="font-semibold text-[var(--ink)]" style={{ fontWeight: 600 }}>Company:</span> {project.company}</p>
                     </div>
                   </div>
 
-                  <div>
-                    <h3 className="text-sm font-medium text-[var(--ink)] my-3">Key Achievements</h3>
-                    <ul className="space-y-2">
-                      {project.highlights.map((highlight, highlightIndex) => (
-                        <li key={highlightIndex} className="flex items-start gap-2 text-sm text-[var(--body)]">
-                          <span className="w-1.5 h-1.5 bg-[var(--ink)] rounded-full mt-2 flex-shrink-0"></span>
-                          {highlight}
-                        </li>
-                      ))}
-                    </ul>
+                  <div className="md:col-span-3">
+                    <p className="text-sm text-[var(--ink-muted-80)] leading-[1.47] mb-6">
+                      {project.longDescription}
+                    </p>
+
+                    <div className="mb-6">
+                      <h3 className="text-sm font-semibold text-[var(--ink)] mb-3" style={{ fontWeight: 600 }}>Technologies Used</h3>
+                      <div className="flex flex-wrap gap-2">
+                        {project.technologies.map((tech, techIndex) => (
+                          <span key={techIndex} className="badge-pill">{tech}</span>
+                        ))}
+                      </div>
+                    </div>
+
+                    <div>
+                      <h3 className="text-sm font-semibold text-[var(--ink)] mb-3" style={{ fontWeight: 600 }}>Key Achievements</h3>
+                      <ul className="space-y-2">
+                        {project.highlights.map((highlight, highlightIndex) => (
+                          <li key={highlightIndex} className="flex items-start gap-2 text-sm text-[var(--ink-muted-80)]">
+                            <span className="w-1.5 h-1.5 bg-[var(--primary)] rounded-full mt-2 flex-shrink-0"></span>
+                            {highlight}
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
                   </div>
                 </div>
               </div>
-            </div>
-          ))}
-        </div>
-
-        {/* CTA - Clay surface-soft band */}
-        <div className="mt-16 animate-on-scroll">
-          {/* <hr className="hairline my-12" /> */}
-          <div className="cta-band">
-            <div className="max-w-2xl">
-              <h2 className="display-sm text-[var(--ink)] my-4">Interested in Working Together?</h2>
-              <p className="text-[var(--body)] my-6 leading-relaxed">
-                I&apos;m always excited to take on new challenges and build products that make a difference.
-                Let&apos;s discuss how we can create something amazing together.
-              </p>
-              <a href="/contact" className="btn btn-primary">
-                Get In Touch
-              </a>
-            </div>
+            ))}
           </div>
         </div>
-      </div>
+      </section>
+
+      {/* Dark Tile — CTA */}
+      <section className="product-tile product-tile-dark">
+        <div className="max-w-2xl mx-auto responsive-padding-x">
+          <div className="animate-on-scroll">
+            <h2 className="display-lg text-[var(--on-dark)] mb-4">Interested in Working Together?</h2>
+            <p className="text-base text-[var(--body-on-dark)] mb-8 opacity-80">
+              Let&apos;s discuss how we can create something amazing together.
+            </p>
+            <a href="/contact" className="btn btn-primary">Get In Touch</a>
+          </div>
+        </div>
+      </section>
     </div>
   );
 }

@@ -42,29 +42,29 @@ export const metadata: Metadata = {
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-[var(--canvas)]">
+    <div>
       <ScrollAnimations />
 
-      {/* Hero Section — Clay editorial hero */}
-      <section className="section-padding responsive-padding-x">
-        <div className="max-w-4xl mx-auto">
+      {/* Light Tile — Hero */}
+      <section className="product-tile product-tile-light">
+        <div className="max-w-3xl mx-auto responsive-padding-x">
           <div className="animate-fade-in">
-            <h1 className="display-xl text-[var(--ink)] mb-6">
+            <h1 className="hero-display text-[var(--ink)] mb-4">
               Product Manager
             </h1>
-            <h2 className="display-lg text-[var(--body)] mb-8">
+            <p className="product-tile-subtitle text-[var(--ink)]">
               &amp; Software Engineer
-            </h2>
+            </p>
           </div>
 
           <div className="animate-fade-in animate-delay-200">
-            <p className="text-xl text-[var(--body)] max-w-2xl leading-relaxed mb-10">
+            <p className="lead-text text-[var(--body)] max-w-xl mx-auto mb-10">
               7+ years delivering products from concept to launch.
               Recently promoted to Product Manager with a strong technical foundation.
             </p>
           </div>
 
-          <div className="animate-fade-in animate-delay-400 flex items-center gap-4">
+          <div className="animate-fade-in animate-delay-400 flex items-center justify-center gap-4">
             <Link href="/contact" className="btn btn-primary">
               Resume
             </Link>
@@ -75,28 +75,23 @@ export default function Home() {
         </div>
       </section>
 
-      <hr className="hairline mx-auto" />
-
-      {/* About Section */}
-      <section className="section-padding responsive-padding-x">
-        <div className="max-w-4xl mx-auto">
-          <div className="space-y-12">
-            <h2 className="display-md text-[var(--ink)] animate-slide-up">About</h2>
-
-            <div className="space-y-6 animate-group">
-              <p className="text-lg text-[var(--body)] leading-relaxed animate-stagger">
+      {/* Dark Tile — About Me */}
+      <section className="product-tile product-tile-dark">
+        <div className="max-w-3xl mx-auto responsive-padding-x">
+          <div className="animate-on-scroll">
+            <h2 className="display-lg text-[var(--on-dark)] mb-4">About</h2>
+            <div className="space-y-6 text-left max-w-2xl mx-auto">
+              <p className="text-base text-[var(--body-on-dark)] leading-[1.47]">
                 With 7+ years in the tech industry, I&apos;ve evolved from a passionate
                 developer to a Product Manager who understands both the technical
                 and business sides of product development.
               </p>
-
-              <p className="text-lg text-[var(--body)] leading-relaxed animate-stagger">
-                My technical journey spans Flutter development for mobile & web,
+              <p className="text-base text-[var(--body-on-dark)] leading-[1.47]">
+                My technical journey spans Flutter development for mobile &amp; web,
                 React/NextJS for modern web applications, and backend development.
                 I&apos;ve successfully delivered multiple projects from conception to launch.
               </p>
-
-              <p className="text-lg text-[var(--body)] leading-relaxed animate-stagger">
+              <p className="text-base text-[var(--body-on-dark)] leading-[1.47]">
                 Recently promoted to Product Manager, I leverage my technical background
                 to bridge the gap between engineering teams and business objectives,
                 ensuring products are both technically sound and market-ready.
@@ -106,44 +101,39 @@ export default function Home() {
         </div>
       </section>
 
-      <hr className="hairline mx-auto" />
+      {/* Parchment Tile — Skills */}
+      <section className="product-tile product-tile-parchment">
+        <div className="max-w-4xl mx-auto responsive-padding-x">
+          <div className="animate-on-scroll">
+            <h2 className="display-lg text-[var(--ink)] mb-8 text-center">Skills</h2>
 
-      {/* Skills Section — Clay saturated feature cards */}
-      <section className="section-padding responsive-padding-x">
-        <div className="max-w-4xl mx-auto">
-          <div className="space-y-12">
-            <h2 className="display-md text-[var(--ink)] animate-slide-up">Skills</h2>
-
-            <div className="grid md:grid-cols-3 gap-6 animate-on-scroll">
-              {/* Pink card — mobile & web dev */}
-              <div className="feature-card feature-card-pink" tabIndex={0}>
-                <h3 className="feature-card-title">Mobile & Web Development</h3>
-                <p className="feature-card-description">Cross-platform development with Flutter and modern web technologies</p>
-                <div className="feature-card-tags">
-                  <span className="feature-card-tag">Flutter</span>
-                  <span className="feature-card-tag">Mobile Apps</span>
-                  <span className="feature-card-tag">Web Apps</span>
+            <div className="grid md:grid-cols-3 gap-6 text-left">
+              <div className="utility-card">
+                <h3 className="text-base font-semibold text-[var(--ink)] mb-2" style={{ fontWeight: 600 }}>Mobile &amp; Web Development</h3>
+                <p className="text-sm text-[var(--ink-muted-80)] mb-4" style={{ lineHeight: '1.47' }}>Cross-platform development with Flutter and modern web technologies</p>
+                <div className="flex flex-wrap gap-2">
+                  <span className="badge-pill">Flutter</span>
+                  <span className="badge-pill">Mobile Apps</span>
+                  <span className="badge-pill">Web Apps</span>
                 </div>
               </div>
 
-              {/* Lavender card — full-stack */}
-              <div className="feature-card feature-card-lavender" tabIndex={0}>
-                <h3 className="feature-card-title">Full-Stack Development</h3>
-                <p className="feature-card-description">Frontend expertise with React/NextJS and backend development experience</p>
-                <div className="feature-card-tags">
-                  <span className="feature-card-tag">React</span>
-                  <span className="feature-card-tag">NextJS</span>
-                  <span className="feature-card-tag">Backend</span>
+              <div className="utility-card">
+                <h3 className="text-base font-semibold text-[var(--ink)] mb-2" style={{ fontWeight: 600 }}>Full-Stack Development</h3>
+                <p className="text-sm text-[var(--ink-muted-80)] mb-4" style={{ lineHeight: '1.47' }}>Frontend expertise with React/NextJS and backend development experience</p>
+                <div className="flex flex-wrap gap-2">
+                  <span className="badge-pill">React</span>
+                  <span className="badge-pill">NextJS</span>
+                  <span className="badge-pill">Backend</span>
                 </div>
               </div>
 
-              {/* Peach card — product */}
-              <div className="feature-card feature-card-peach" tabIndex={0}>
-                <h3 className="feature-card-title">Product & Strategy</h3>
-                <p className="feature-card-description">Product management and strategic thinking</p>
-                <div className="feature-card-tags">
-                  <span className="feature-card-tag">Product Strategy</span>
-                  <span className="feature-card-tag">Leadership</span>
+              <div className="utility-card">
+                <h3 className="text-base font-semibold text-[var(--ink)] mb-2" style={{ fontWeight: 600 }}>Product &amp; Strategy</h3>
+                <p className="text-sm text-[var(--ink-muted-80)] mb-4" style={{ lineHeight: '1.47' }}>Product management and strategic thinking</p>
+                <div className="flex flex-wrap gap-2">
+                  <span className="badge-pill">Product Strategy</span>
+                  <span className="badge-pill">Leadership</span>
                 </div>
               </div>
             </div>
@@ -151,21 +141,19 @@ export default function Home() {
         </div>
       </section>
 
-      <hr className="hairline mx-auto" />
-
-      {/* CTA Band — Clay surface-soft band */}
-      <section className="section-padding responsive-padding-x">
-        <div className="max-w-4xl mx-auto">
-          <div className="cta-band text-center animate-on-scroll">
-            <h2 className="display-sm text-[var(--ink)] mb-4">
+      {/* Dark Tile — CTA */}
+      <section className="product-tile product-tile-dark">
+        <div className="max-w-2xl mx-auto responsive-padding-x">
+          <div className="animate-on-scroll">
+            <h2 className="display-lg text-[var(--on-dark)] mb-4">
               Let&apos;s build something together
             </h2>
-            <p className="text-[var(--body)] mb-8 max-w-lg mx-auto">
+            <p className="text-base text-[var(--body-on-dark)] mb-8 opacity-80 max-w-md mx-auto">
               I&apos;m always open to discussing new opportunities and innovative projects.
             </p>
             <Link
               href="/contact"
-              className="btn btn-primary"
+              className="btn btn-primary inline-flex"
             >
               Get In Touch
             </Link>

@@ -2,39 +2,32 @@
 
 @layer base {
   :root {
-    /* Clay cream-tinted palette */
-    --canvas: #fffaf0;
-    --ink: #0a0a0a;
-    --body: #3a3a3a;
-    --body-strong: #1a1a1a;
-    --muted: #6a6a6a;
-    --muted-soft: #9a9a9a;
-    --hairline: #e5e5e5;
-    --hairline-soft: #f0f0f0;
-    --surface-soft: #faf5e8;
-    --surface-card: #f5f0e0;
-    --surface-strong: #ebe6d6;
+    /* Apple-inspired palette */
+    --canvas: #ffffff;
+    --canvas-parchment: #f5f5f7;
+    --surface-pearl: #fafafc;
+    --ink: #1d1d1f;
+    --body: #1d1d1f;
+    --body-on-dark: #ffffff;
+    --body-muted: #cccccc;
+    --ink-muted-80: #333333;
+    --ink-muted-48: #7a7a7a;
+    --divider-soft: #f0f0f0;
+    --hairline: #e0e0e0;
 
-    /* Dark surfaces (teal-tinted near-black) */
-    --surface-dark: #0a1a1a;
-    --surface-dark-elevated: #1a2a2a;
+    /* Dark surfaces */
+    --surface-tile-1: #272729;
+    --surface-tile-2: #2a2a2c;
+    --surface-tile-3: #252527;
+    --surface-black: #000000;
+    --surface-chip-translucent: #d2d2d7;
 
     /* Brand / Primary */
-    --primary: #0a0a0a;
-    --primary-active: #1f1f1f;
-    --primary-disabled: #e5e5e5;
+    --primary: #0066cc;
+    --primary-focus: #0071e3;
+    --primary-on-dark: #2997ff;
     --on-primary: #ffffff;
     --on-dark: #ffffff;
-    --on-dark-soft: #a0a0a0;
-
-    /* Brand saturated colors for feature cards */
-    --brand-pink: #ff4d8b;
-    --brand-teal: #1a3a3a;
-    --brand-lavender: #b8a4ed;
-    --brand-peach: #ffb084;
-    --brand-ochre: #e8b94a;
-    --brand-mint: #a4d4c5;
-    --brand-coral: #ff6b5a;
 
     /* Semantic */
     --success: #22c55e;
@@ -47,20 +40,21 @@
     --border: var(--hairline);
     --text-primary: var(--ink);
     --text-secondary: var(--body);
-    --surface: var(--surface-soft);
+    --surface: var(--canvas);
 
-    /* Border Radius */
-    --rounded-xs: 6px;
+    /* Border Radius - Apple system */
+    --rounded-none: 0px;
+    --rounded-xs: 5px;
     --rounded-sm: 8px;
-    --rounded-md: 12px;
-    --rounded-lg: 16px;
-    --rounded-xl: 24px;
+    --rounded-md: 11px;
+    --rounded-lg: 18px;
     --rounded-pill: 9999px;
+    --rounded-full: 9999px;
 
     /* Typography Scale */
     --font-size-xs: 0.75rem;
     --font-size-sm: 0.875rem;
-    --font-size-base: 1rem;
+    --font-size-base: 1.0625rem;
     --font-size-lg: 1.125rem;
     --font-size-xl: 1.25rem;
     --font-size-2xl: 1.5rem;
@@ -68,30 +62,30 @@
     --font-size-4xl: 2.5rem;
     --font-size-5xl: 3rem;
     --font-size-6xl: 3.5rem;
-    --font-size-7xl: 4rem;
 
-    /* Display sizes (Clay: Plain Black / Inter 500) */
-    --display-xl: 4.5rem;
-    --display-lg: 3.5rem;
-    --display-md: 2.5rem;
-    --display-sm: 2rem;
+    /* Display sizes */
+    --hero-display: 3.5rem;
+    --display-lg: 2.5rem;
+    --display-md: 2.125rem;
 
-    /* Font Weights */
+    /* Font Weights - Apple ladder: 300, 400, 600, 700 */
+    --font-weight-light: 300;
     --font-weight-normal: 400;
-    --font-weight-medium: 500;
     --font-weight-semibold: 600;
+    --font-weight-bold: 700;
 
     /* Line Heights */
-    --line-height-display: 1.0;
-    --line-height-display-lg: 1.05;
-    --line-height-display-md: 1.1;
-    --line-height-display-sm: 1.15;
+    --line-height-display: 1.07;
+    --line-height-display-lg: 1.1;
+    --line-height-display-md: 1.47;
+    --line-height-lead: 1.14;
+    --line-height-body: 1.47;
     --line-height-tight: 1.2;
-    --line-height-ui: 1.4;
-    --line-height-relaxed: 1.55;
-    --line-height-loose: 1.6;
+    --line-height-ui: 1.29;
+    --line-height-relaxed: 1.6;
+    --line-height-dense: 2.41;
 
-    /* Spacing Scale - 4px base unit */
+    /* Spacing Scale - 8px base unit */
     --space-1: 0.25rem;
     --space-2: 0.5rem;
     --space-3: 0.75rem;
@@ -106,7 +100,7 @@
     --space-24: 6rem;
 
     /* Section spacing */
-    --section-padding: 6rem;
+    --section-padding: 5rem;
 
     /* Animation Variables */
     --duration-fast: 150ms;
@@ -118,43 +112,36 @@
   }
 
   .dark {
-    /* Dark mode - teal-tinted dark palette */
-    --canvas: #0a1a1a;
-    --ink: #fffaf0;
-    --body: #a0a0a0;
-    --body-strong: #e5e5e5;
-    --muted: #6a7a7a;
-    --muted-soft: #5a6a6a;
-    --hairline: #1a2a2a;
-    --hairline-soft: #152525;
-    --surface-soft: #0d1d1d;
-    --surface-card: #152525;
-    --surface-strong: #1a2a2a;
+    --canvas: #1d1d1f;
+    --canvas-parchment: #272729;
+    --surface-pearl: #2a2a2c;
+    --ink: #f5f5f7;
+    --body: #f5f5f7;
+    --body-on-dark: #ffffff;
+    --body-muted: #86868b;
+    --ink-muted-80: #d2d2d7;
+    --ink-muted-48: #86868b;
+    --divider-soft: #333333;
+    --hairline: #444444;
 
-    --surface-dark: #050d0d;
-    --surface-dark-elevated: #0d1d1d;
+    --surface-tile-1: #1d1d1f;
+    --surface-tile-2: #2a2a2c;
+    --surface-tile-3: #252527;
+    --surface-black: #000000;
+    --surface-chip-translucent: #444444;
 
-    --primary: #fffaf0;
-    --primary-active: #e5e5e5;
-    --primary-disabled: #2a3a3a;
-    --on-primary: #0a0a0a;
-    --on-dark: #fffaf0;
-    --on-dark-soft: #a0a0a0;
-
-    --brand-pink: #ff4d8b;
-    --brand-teal: #1a3a3a;
-    --brand-lavender: #b8a4ed;
-    --brand-peach: #ffb084;
-    --brand-ochre: #e8b94a;
-    --brand-mint: #a4d4c5;
-    --brand-coral: #ff6b5a;
+    --primary: #2997ff;
+    --primary-focus: #0071e3;
+    --primary-on-dark: #2997ff;
+    --on-primary: #ffffff;
+    --on-dark: #ffffff;
 
     --background: var(--canvas);
     --foreground: var(--ink);
     --border: var(--hairline);
     --text-primary: var(--ink);
     --text-secondary: var(--body);
-    --surface: var(--surface-soft);
+    --surface: var(--canvas);
   }
 }
 
@@ -166,10 +153,11 @@ html {
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
   font-size: var(--font-size-base);
   font-weight: var(--font-weight-normal);
-  line-height: var(--line-height-relaxed);
+  line-height: var(--line-height-body);
+  letter-spacing: -0.374px;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   transition: background-color var(--duration-normal) var(--easing-ease),
@@ -234,7 +222,7 @@ body {
 .animate-delay-700 { animation-delay: 0.7s; }
 .animate-delay-800 { animation-delay: 0.8s; }
 
-/* Enhanced Theme Transition System */
+/* Theme Transition System */
 :root {
   --theme-transition-duration: 0ms;
 }
@@ -303,7 +291,6 @@ body {
   transform: scale(1) translateY(0);
 }
 
-/* Staggered animation support */
 .animate-stagger {
   opacity: 0;
   transform: translateY(20px);
@@ -334,7 +321,6 @@ body {
   transform: translateY(0);
 }
 
-/* Reduced motion support */
 @media (prefers-reduced-motion: reduce) {
   .animate-on-scroll,
   .animate-fade-in-scroll,
@@ -349,91 +335,69 @@ body {
 }
 
 /* Typography Utility Classes */
-/* Clay uses Plain Black (substituted with Inter weight 500) for display,
-   with negative letter-spacing as the brand voice. */
+/* Apple uses SF Pro Display (600 weight) with negative letter-spacing. */
+/* Substituted with Inter / system-ui. */
 
-.display-xl {
-  font-family: 'Inter', sans-serif;
-  font-size: var(--display-xl);
-  font-weight: 500;
+.hero-display {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: var(--hero-display);
+  font-weight: 600;
   line-height: var(--line-height-display);
-  letter-spacing: -0.035em;
+  letter-spacing: -0.28px;
 }
 
 .display-lg {
-  font-family: 'Inter', sans-serif;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   font-size: var(--display-lg);
-  font-weight: 500;
+  font-weight: 600;
   line-height: var(--line-height-display-lg);
-  letter-spacing: -0.03em;
+  letter-spacing: 0;
 }
 
 .display-md {
-  font-family: 'Inter', sans-serif;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   font-size: var(--display-md);
-  font-weight: 500;
+  font-weight: 600;
   line-height: var(--line-height-display-md);
-  letter-spacing: -0.025em;
+  letter-spacing: -0.374px;
 }
 
-.display-sm {
-  font-family: 'Inter', sans-serif;
-  font-size: var(--display-sm);
-  font-weight: 500;
-  line-height: var(--line-height-display-sm);
-  letter-spacing: -0.015em;
+.lead-text {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 28px;
+  font-weight: 400;
+  line-height: var(--line-height-lead);
+  letter-spacing: 0.196px;
 }
 
-.title-lg {
-  font-family: 'Inter', sans-serif;
-  font-size: 24px;
-  font-weight: 600;
-  line-height: 1.3;
-  letter-spacing: -0.3px;
-}
-
-.title-md {
-  font-family: 'Inter', sans-serif;
-  font-size: 18px;
-  font-weight: 600;
-  line-height: 1.4;
-  letter-spacing: 0;
-}
-
-.title-sm {
-  font-family: 'Inter', sans-serif;
-  font-size: 16px;
-  font-weight: 600;
-  line-height: 1.4;
-  letter-spacing: 0;
-}
-
-.text-xs { font-size: var(--font-size-xs); line-height: var(--line-height-ui); }
-.text-sm { font-size: var(--font-size-sm); line-height: var(--line-height-ui); }
-.text-base { font-size: var(--font-size-base); line-height: var(--line-height-relaxed); }
-.text-lg { font-size: var(--font-size-lg); line-height: var(--line-height-relaxed); }
-.text-xl { font-size: var(--font-size-xl); line-height: var(--line-height-relaxed); }
-.text-2xl { font-size: var(--font-size-2xl); line-height: var(--line-height-tight); }
-.text-3xl { font-size: var(--font-size-3xl); line-height: var(--line-height-tight); }
+.text-xs { font-size: 0.75rem; line-height: 1.3; }
+.text-sm { font-size: 0.875rem; line-height: var(--line-height-ui); letter-spacing: -0.224px; }
+.text-base { font-size: 1.0625rem; line-height: var(--line-height-body); letter-spacing: -0.374px; }
+.text-lg { font-size: 1.125rem; line-height: var(--line-height-body); letter-spacing: -0.374px; }
+.text-xl { font-size: 1.25rem; line-height: var(--line-height-lead); }
+.text-2xl { font-size: 1.5rem; line-height: var(--line-height-tight); }
+.text-3xl { font-size: 2rem; line-height: var(--line-height-display-lg); }
 
 /* Responsive Typography */
 @media (max-width: 640px) {
-  .display-xl { font-size: 2.5rem; letter-spacing: -0.025em; }
-  .display-lg { font-size: 2.25rem; letter-spacing: -0.02em; }
-  .display-md { font-size: 1.75rem; letter-spacing: -0.015em; }
-  .display-sm { font-size: 1.5rem; letter-spacing: -0.01em; }
+  .hero-display { font-size: 2.5rem; }
+  .display-lg { font-size: 2rem; }
+  .display-md { font-size: 1.5rem; }
+  .lead-text { font-size: 1.5rem; }
 }
 
 /* Font Weight Utilities */
+.font-light { font-weight: var(--font-weight-light); }
 .font-normal { font-weight: var(--font-weight-normal); }
-.font-medium { font-weight: var(--font-weight-medium); }
 .font-semibold { font-weight: var(--font-weight-semibold); }
+.font-bold { font-weight: var(--font-weight-bold); }
 
 /* Text color utilities */
 .text-primary { color: var(--ink); }
 .text-secondary { color: var(--body); }
-.text-muted { color: var(--muted); }
-.text-brand-pink { color: var(--brand-pink); }
+.text-muted { color: var(--ink-muted-48); }
+.text-link { color: var(--primary); }
+.text-link-on-dark { color: var(--primary-on-dark); }
 
 /* Spacing Utilities */
 .space-y-1 > * + * { margin-top: var(--space-1); }
@@ -487,16 +451,16 @@ body {
 .py-16 { padding-top: var(--space-16); padding-bottom: var(--space-16); }
 .py-20 { padding-top: var(--space-20); padding-bottom: var(--space-20); }
 
-/* Button System - Clay-inspired */
+/* Button System - Apple-inspired */
 .btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-family: 'Inter', sans-serif;
-  font-weight: 600;
-  font-size: 14px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-weight: 400;
+  font-size: 17px;
   line-height: 1;
-  border-radius: var(--rounded-md);
+  border-radius: var(--rounded-pill);
   transition: all var(--duration-normal) var(--easing-ease);
   cursor: pointer;
   text-decoration: none;
@@ -507,87 +471,93 @@ body {
   touch-action: manipulation;
   user-select: none;
   min-height: 44px;
-  padding: 12px 20px;
+  padding: 11px 22px;
 }
 
-/* Primary Button - Near-black (Clay primary) */
+/* Primary Button - Action Blue pill */
 .btn-primary {
   background-color: var(--primary);
   color: var(--on-primary);
-  border: 1px solid var(--primary);
 }
 
 .btn-primary:hover {
-  background-color: var(--primary-active);
-  border-color: var(--primary-active);
+  background-color: var(--primary-focus);
 }
 
 .btn-primary:active {
-  transform: scale(0.98);
+  transform: scale(0.95);
 }
 
 .btn-primary:focus-visible {
-  outline: 2px solid var(--primary);
+  outline: 2px solid var(--primary-focus);
   outline-offset: 2px;
 }
 
-/* Secondary Button - Cream with hairline outline */
+/* Secondary Pill - ghost blue */
 .btn-secondary {
-  background-color: var(--canvas);
-  color: var(--ink);
-  border: 1px solid var(--hairline);
+  background-color: transparent;
+  color: var(--primary);
+  border: 1px solid var(--primary);
 }
 
 .btn-secondary:hover {
-  background-color: var(--surface-soft);
-  border-color: var(--ink);
+  background-color: var(--canvas-parchment);
 }
 
 .btn-secondary:active {
-  transform: scale(0.98);
+  transform: scale(0.95);
 }
 
 .btn-secondary:focus-visible {
-  outline: 2px solid var(--hairline);
+  outline: 2px solid var(--primary-focus);
   outline-offset: 2px;
 }
 
-/* Button on Color - white button for use over saturated feature cards */
-.btn-on-color {
-  background-color: var(--canvas);
-  color: var(--ink);
-  border: 1px solid transparent;
-}
-
-.btn-on-color:hover {
-  background-color: var(--surface-card);
-}
-
-/* Text Link Button */
-.btn-text-link {
-  background-color: transparent;
-  color: var(--ink);
-  padding: 8px 12px;
-  border: none;
+/* Dark utility button -- used on global nav */
+.btn-dark-utility {
+  background-color: var(--ink);
+  color: var(--on-dark);
+  font-size: 14px;
+  font-weight: 400;
+  border-radius: var(--rounded-sm);
+  padding: 8px 15px;
   min-height: auto;
-  font-weight: 500;
 }
 
-.btn-text-link:hover {
-  opacity: 0.7;
+.btn-dark-utility:hover {
+  background-color: #2d2d2f;
+}
+
+.btn-dark-utility:active {
+  transform: scale(0.95);
+}
+
+/* Store hero CTA - larger pill */
+.btn-store-hero {
+  background-color: var(--primary);
+  color: var(--on-primary);
+  font-size: 18px;
+  font-weight: 300;
+  padding: 14px 28px;
+  border-radius: var(--rounded-pill);
+}
+
+.btn-store-hero:active {
+  transform: scale(0.95);
 }
 
 /* Button sizes */
 .btn-sm {
   padding: 8px 16px;
   min-height: 36px;
-  font-size: 13px;
+  font-size: 14px;
 }
 
 .btn-lg {
   padding: 14px 28px;
   min-height: 48px;
-  font-size: 15px;
+  font-size: 18px;
+  font-weight: 300;
 }
 
 .btn-full {
@@ -601,111 +571,63 @@ body {
   transform: none !important;
 }
 
-/* Text Link */
-.text-link {
-  color: var(--ink);
-  text-decoration: underline;
+/* Text Link - Action Blue */
+.text-link-blue {
+  color: var(--primary);
+  text-decoration: none;
   transition: color var(--duration-fast) var(--easing-ease);
 }
 
-.text-link:hover {
-  color: var(--body);
+.text-link-blue:hover {
+  text-decoration: underline;
 }
 
-/* Feature Cards - Clay saturated brand-color cards */
-.feature-card {
+/* Product Tiles - Apple full-bleed */
+.product-tile {
   position: relative;
-  border-radius: var(--rounded-xl);
-  padding: var(--space-8);
-  transition: all var(--duration-normal) var(--easing-ease-out);
-  overflow: hidden;
-  min-height: 200px;
+  width: 100%;
+  padding: var(--section-padding) 0;
+  text-align: center;
 }
 
-@media (max-width: 640px) {
-  .feature-card {
-    padding: var(--space-6);
-    min-height: 180px;
-  }
+.product-tile-light {
+  background-color: var(--canvas);
+  color: var(--ink);
 }
 
-.feature-card-title {
-  font-family: 'Inter', sans-serif;
-  font-size: 18px;
-  font-weight: 600;
-  line-height: 1.4;
-  letter-spacing: 0;
-  margin-bottom: var(--space-3);
+.product-tile-parchment {
+  background-color: var(--canvas-parchment);
+  color: var(--ink);
 }
 
-.feature-card-description {
-  font-size: var(--font-size-sm);
-  line-height: var(--line-height-relaxed);
-  margin-bottom: var(--space-4);
-}
-
-.feature-card-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-2);
-}
-
-.feature-card-tag {
-  background-color: rgba(0, 0, 0, 0.08);
-  padding: 4px 12px;
-  border-radius: var(--rounded-pill);
-  font-size: var(--font-size-xs);
-  font-weight: 500;
-}
-
-.dark .feature-card-tag {
-  background-color: rgba(255, 255, 255, 0.1);
-}
-
-/* Saturated brand-color card variants */
-.feature-card-pink {
-  background-color: var(--brand-pink);
-  color: #ffffff;
-}
-
-.feature-card-teal {
-  background-color: var(--brand-teal);
+.product-tile-dark {
+  background-color: var(--surface-tile-1);
   color: var(--on-dark);
 }
 
-.feature-card-lavender {
-  background-color: var(--brand-lavender);
-  color: var(--ink);
+.product-tile-subtitle {
+  font-size: 21px;
+  font-weight: 600;
+  line-height: 1.19;
+  letter-spacing: 0.231px;
+  margin-bottom: var(--space-6);
 }
 
-.feature-card-peach {
-  background-color: var(--brand-peach);
-  color: var(--ink);
-}
-
-.feature-card-ochre {
-  background-color: var(--brand-ochre);
-  color: var(--ink);
-}
-
-.feature-card-cream {
-  background-color: var(--surface-card);
-  color: var(--ink);
-}
-
-/* Product Mockup Card — cream bg with hairline */
-.product-mockup-card {
+/* Utility Card - store/accessories grid */
+.utility-card {
   background-color: var(--canvas);
   border: 1px solid var(--hairline);
   border-radius: var(--rounded-lg);
   padding: var(--space-6);
+  transition: all var(--duration-normal) var(--easing-ease-out);
 }
 
-/* Testimonial Card — cream surface */
-.testimonial-card {
-  background-color: var(--surface-card);
-  border-radius: var(--rounded-lg);
-  padding: var(--space-6);
+.utility-card:hover {
+  background-color: var(--canvas-parchment);
+}
+
+.dark .utility-card:hover {
+  background-color: var(--surface-pearl);
 }
 
 /* Theme Toggle */
@@ -717,8 +639,8 @@ body {
   padding: var(--space-2);
   background-color: transparent;
   border: 1px solid transparent;
-  border-radius: var(--rounded-md);
-  color: var(--muted);
+  border-radius: var(--rounded-sm);
+  color: var(--ink-muted-48);
   cursor: pointer;
   transition: all var(--duration-normal) var(--easing-ease);
   outline: none;
@@ -727,19 +649,8 @@ body {
   user-select: none;
 }
 
-@media (max-width: 1024px) {
-  .theme-toggle-button {
-    min-width: 44px;
-    min-height: 44px;
-    padding: var(--space-3);
-  }
-}
-
 .theme-toggle-button:hover {
-  color: var(--ink);
-  background-color: var(--surface-soft);
-  border-color: var(--hairline);
-  transform: scale(1.05);
+  color: var(--on-dark);
 }
 
 .theme-toggle-button:active {
@@ -747,7 +658,7 @@ body {
 }
 
 .theme-toggle-button:focus-visible {
-  outline: 2px solid var(--hairline);
+  outline: 2px solid var(--ink-muted-48);
   outline-offset: 2px;
 }
 
@@ -788,15 +699,15 @@ body {
 }
 
 .theme-toggle-indicator[data-theme="light"] {
-  background-color: var(--brand-ochre);
+  background-color: var(--primary);
 }
 
 .theme-toggle-indicator[data-theme="dark"] {
-  background-color: var(--brand-mint);
+  background-color: var(--primary-on-dark);
 }
 
 .theme-toggle-indicator[data-theme="system"] {
-  background-color: var(--muted);
+  background-color: var(--ink-muted-48);
 }
 
 .theme-toggle-button:hover .theme-toggle-indicator {
@@ -820,8 +731,7 @@ body {
 
 .theme-toggle-button.transitioning {
   pointer-events: none;
-  background-color: var(--surface-soft);
-  border-color: var(--hairline);
+  background-color: var(--surface-pearl);
 }
 
 /* Status badge */
@@ -830,18 +740,10 @@ body {
   align-items: center;
   padding: 4px 12px;
   border-radius: var(--rounded-pill);
-  font-size: var(--font-size-xs);
-  font-weight: 500;
-}
-
-.status-badge-completed {
-  background-color: var(--surface-card);
-  color: var(--muted);
-}
-
-.status-badge-development {
-  background-color: var(--surface-card);
-  color: var(--muted);
+  font-size: 0.75rem;
+  font-weight: 400;
+  color: var(--ink-muted-48);
+  background-color: var(--canvas-parchment);
 }
 
 /* Responsive Spacing Utilities */
@@ -871,36 +773,6 @@ body {
   .responsive-padding-y { padding-top: var(--space-8); padding-bottom: var(--space-8); }
 }
 
-/* Responsive Grid */
-.responsive-grid {
-  display: grid;
-  gap: var(--space-6);
-}
-
-@media (min-width: 641px) {
-  .responsive-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-@media (min-width: 1025px) {
-  .responsive-grid {
-    grid-template-columns: repeat(3, 1fr);
-  }
-}
-
-.responsive-margin-y {
-  margin-top: var(--space-8);
-  margin-bottom: var(--space-8);
-}
-
-@media (min-width: 641px) {
-  .responsive-margin-y {
-    margin-top: var(--space-12);
-    margin-bottom: var(--space-12);
-  }
-}
-
 /* Section spacing */
 .section-padding {
   padding-top: var(--section-padding);
@@ -911,71 +783,51 @@ body {
 .hairline {
   border: none;
   height: 1px;
-  background-color: var(--hairline);
+  background-color: var(--divider-soft);
   margin: 0;
 }
 
-/* Dark card variant */
-.dark-card {
-  background-color: var(--surface-dark);
-  color: var(--on-dark);
-  border-radius: var(--rounded-lg);
-  padding: var(--space-8);
-}
-
-.dark-card .text-secondary {
-  color: var(--on-dark-soft);
+/* Dark section divider */
+.tile-divider {
+  border: none;
+  height: 1px;
+  background-color: transparent;
+  margin: 0;
 }
 
 /* Badge pill */
 .badge-pill {
   display: inline-flex;
   align-items: center;
-  background-color: var(--surface-card);
+  background-color: var(--canvas-parchment);
   color: var(--ink);
-  font-size: 13px;
-  font-weight: 500;
-  line-height: 1.4;
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: var(--line-height-ui);
+  letter-spacing: -0.224px;
   border-radius: var(--rounded-pill);
   padding: 4px 12px;
 }
 
-/* Caption uppercase badge */
-.badge-caption {
-  display: inline-flex;
-  align-items: center;
-  font-size: 12px;
-  font-weight: 600;
-  line-height: 1.4;
-  letter-spacing: 1.5px;
-  text-transform: uppercase;
-  border-radius: var(--rounded-pill);
-  padding: 4px 12px;
-}
-
-/* CTA Band — Clay uses surface-soft background, xl rounded */
+/* CTA Band - parchment background */
 .cta-band {
-  background-color: var(--surface-soft);
-  border-radius: var(--rounded-xl);
-  padding: var(--space-16) var(--space-8);
+  background-color: var(--canvas-parchment);
+  color: var(--ink);
+  padding: var(--space-16) 0;
+  text-align: center;
 }
 
-/* Dark CTA Band (rare use) */
-.cta-band-dark {
-  background-color: var(--surface-dark);
-  color: var(--on-dark);
-  border-radius: var(--rounded-xl);
-  padding: var(--space-16) var(--space-8);
-}
-
-/* Footer — Clay uses cream footer, NOT dark */
+/* Footer - Apple parchment */
 .site-footer {
-  background-color: var(--surface-soft);
-  color: var(--body);
-  padding: var(--space-20) 0;
+  background-color: var(--canvas-parchment);
+  color: var(--ink-muted-48);
+  padding: var(--space-16) 0;
+  font-size: 12px;
+  line-height: 1;
+  letter-spacing: -0.12px;
 }
 
-/* Status indicator dot (for availability) */
+/* Status indicator dot */
 .status-dot {
   width: 12px;
   height: 12px;
@@ -990,7 +842,7 @@ body {
 
 /* Timeline items */
 .timeline-item {
-  border-left: 2px solid var(--hairline);
+  border-left: 2px solid var(--divider-soft);
   padding-left: var(--space-6);
   padding-bottom: var(--space-8);
 }
@@ -999,24 +851,7 @@ body {
   padding-bottom: 0;
 }
 
-/* Category Tab pills */
-.category-tab {
-  background-color: transparent;
-  color: var(--muted);
-  font-family: 'Inter', sans-serif;
-  font-size: 14px;
-  font-weight: 500;
-  line-height: 1.4;
-  border-radius: var(--rounded-pill);
-  padding: 8px 16px;
-  border: none;
-  cursor: pointer;
-  transition: all var(--duration-normal) var(--easing-ease);
-}
-
-.category-tab-active {
-  background-color: var(--surface-card);
-  color: var(--ink);
-  border-radius: var(--rounded-pill);
-  padding: 8px 16px;
+/* Product shadow - Apple's single shadow for imagery */
+.product-shadow {
+  box-shadow: rgba(0, 0, 0, 0.22) 3px 5px 30px 0;
 }

@@ -1,15 +1,20 @@
-/* Typography Stack — Clay Design System */
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+/* Typography Stack — Apple Design System */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
 
 :root {
   --display-font-stack:
-    'Inter',
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    Roboto,
     sans-serif;
 
   --body-font-stack:
-    'Inter',
+    system-ui,
     -apple-system,
     BlinkMacSystemFont,
+    'Inter',
     'Segoe UI',
     Roboto,
     'Helvetica Neue',
@@ -36,5 +41,5 @@ body {
 
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--display-font-stack);
-  font-weight: 500;
+  font-weight: 600;
 }

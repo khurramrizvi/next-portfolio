@@ -6,7 +6,7 @@ import ThemeScript from "../components/ThemeScript";
 export const metadata: Metadata = {
   title: {
     default: "Khurram Rizvi | Product Manager & Software Engineer",
-    template: "%s | Khurram Rizvi"
+    template: "%s — Khurram Rizvi"
   },
   description: "Product Manager and Software Engineer with 7+ years of experience in Flutter, React, NextJS, and product delivery. Bridging technology and business to create impactful products.",
   keywords: [
@@ -80,11 +80,11 @@ export default function RootLayout({
         <link rel="icon" href="/favicon.ico" sizes="any" />
         <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
         <link rel="apple-touch-icon" href="/favicon.svg" />
-        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet" />
       </head>
       <body className="antialiased min-h-screen">
         <Navigation />
-        <main className="pt-16">
+        <main>
           {children}
         </main>
       </body>
