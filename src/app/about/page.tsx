@@ -45,22 +45,43 @@ export default function About() {
   return (
     <div className="min-h-screen bg-[var(--canvas)]">
       <ScrollAnimations />
-      <div className="max-w-4xl mx-auto responsive-padding-x section-padding">
-        {/* Header */}
-        <div className="mb-16">
-          <h1 className="display-lg text-[var(--ink)] mb-6 animate-slide-up">
-            About
-          </h1>
-          <p className="text-xl text-[var(--body)] max-w-3xl leading-relaxed animate-fade-in-scroll">
-            A passionate Product Manager and Software Engineer with 7+ years of experience
-            in building thoughtful, user-centered products.
-          </p>
-        </div>
 
+      {/* Hero Section */}
+      <section className="section-padding responsive-padding-x">
+        <div className="max-w-4xl mx-auto">
+          <div className="animate-fade-in">
+            <h1 className="display-xl text-[var(--ink)] my-6">
+              About
+            </h1>
+            <h2 className="display-lg text-[var(--body)] my-8">
+              Product Manager &amp; Software Engineer
+            </h2>
+          </div>
+
+          <div className="animate-fade-in animate-delay-200">
+            <p className="text-xl text-[var(--body)] max-w-2xl leading-relaxed my-10">
+              A passionate Product Manager and Software Engineer with 7+ years of experience
+              in building thoughtful, user-centered products.
+            </p>
+          </div>
+
+          <div className="animate-fade-in animate-delay-400 flex items-center gap-4">
+            <a href="/contact" className="btn btn-primary">
+              Get In Touch
+            </a>
+            <a href="/projects" className="btn btn-secondary">
+              View Projects
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <hr className="hairline mx-auto" />
+
+      <div className="max-w-4xl mx-auto responsive-padding-x section-padding">
         {/* Main Content */}
         <div className="space-y-16 mb-16">
           <div className="animate-on-scroll">
-            <hr className="hairline mb-12" />
             <h2 className="display-md text-[var(--ink)] mb-6">My Journey</h2>
             <div className="space-y-4 text-[var(--body)] animate-group">
               <p className="text-lg leading-relaxed animate-stagger">
@@ -77,8 +98,8 @@ export default function About() {
           </div>
 
           <div className="animate-on-scroll">
-            <hr className="hairline mb-12" />
-            <h2 className="display-md text-[var(--ink)] mb-6">Current Focus</h2>
+            <hr className="hairline my-12" />
+            <h2 className="display-md text-[var(--ink)] my-6">Current Focus</h2>
             <div className="space-y-4 text-[var(--body)] animate-group">
               <p className="text-lg leading-relaxed animate-stagger">
                 Currently working at <strong className="text-[var(--ink)]">Enso Group</strong> as a Product Manager, where I&apos;m
@@ -97,7 +118,7 @@ export default function About() {
         {/* Experience Timeline */}
         <div className="animate-on-scroll">
           <hr className="hairline mb-12" />
-          <h2 className="display-md text-[var(--ink)] mb-8">Professional Experience</h2>
+          <h2 className="display-md text-[var(--ink)] my-8">Professional Experience</h2>
           <div className="space-y-8 animate-group">
             <div className="timeline-item animate-stagger">
               <h3 className="text-xl font-medium text-[var(--ink)]">Product Manager</h3>
@@ -131,10 +152,10 @@ export default function About() {
         {/* Skills & Technologies */}
         <div className="mt-16 animate-on-scroll">
           <hr className="hairline mb-12" />
-          <h2 className="display-md text-[var(--ink)] mb-8">Skills & Technologies</h2>
+          <h2 className="display-md text-[var(--ink)] my-8">Skills & Technologies</h2>
           <div className="grid md:grid-cols-2 gap-8 animate-group">
             <div className="animate-stagger">
-              <h3 className="text-lg font-medium text-[var(--ink)] mb-4">Technical Skills</h3>
+              <h3 className="text-lg font-medium text-[var(--ink)] my-4">Technical Skills</h3>
               <div className="flex flex-wrap gap-2">
                 <span className="badge-pill">Flutter</span>
                 <span className="badge-pill">React</span>
@@ -146,7 +167,7 @@ export default function About() {
             </div>
 
             <div className="animate-stagger">
-              <h3 className="text-lg font-medium text-[var(--ink)] mb-4">Product Skills</h3>
+              <h3 className="text-lg font-medium text-[var(--ink)] my-4">Product Skills</h3>
               <div className="flex flex-wrap gap-2">
                 <span className="badge-pill">Product Strategy</span>
                 <span className="badge-pill">User Experience</span>

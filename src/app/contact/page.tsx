@@ -74,17 +74,40 @@ export default function Contact() {
   return (
     <div className="min-h-screen bg-[var(--canvas)]">
       <ScrollAnimations />
-      <div className="max-w-4xl mx-auto responsive-padding-x section-padding">
-        {/* Header */}
-        <div className="mb-16">
-          <h1 className="display-lg text-[var(--ink)] mb-6 animate-slide-up">
-            Contact
-          </h1>
-          <p className="text-xl text-[var(--body)] max-w-3xl leading-relaxed animate-fade-in-scroll">
-            I&apos;m always interested in discussing new opportunities, innovative projects,
-            and ways to create impactful products together.
-          </p>
+
+      {/* Hero Section */}
+      <section className="section-padding responsive-padding-x">
+        <div className="max-w-4xl mx-auto">
+          <div className="animate-fade-in">
+            <h1 className="display-xl text-[var(--ink)] my-6">
+              Contact
+            </h1>
+            <h2 className="display-lg text-[var(--body)] my-8"> 
+              Let&apos;s Build Something Together
+            </h2>
+          </div>
+
+          <div className="animate-fade-in animate-delay-200">
+            <p className="text-xl text-[var(--body)] max-w-2xl leading-relaxed mb-10">
+              I&apos;m always interested in discussing new opportunities, innovative projects,
+              and ways to create impactful products together.
+            </p>
+          </div>
+
+          <div className="animate-fade-in animate-delay-400 flex items-center gap-4">
+            <a href="mailto:khurram@example.com" className="btn btn-primary">
+              Email Me
+            </a>
+            <a href="/projects" className="btn btn-secondary">
+              View Projects
+            </a>
+          </div>
         </div>
+      </section>
+
+      <hr className="hairline mx-auto" />
+
+      <div className="max-w-4xl mx-auto responsive-padding-x section-padding">
 
         {/* Info Cards */}
         <div className="grid md:grid-cols-2 gap-6 mb-12 animate-group">
@@ -145,9 +168,9 @@ export default function Contact() {
         </div>
 
         {/* Social Links */}
-        <div className="mb-12 animate-on-scroll">
+        <div className="mb-12">
           <hr className="hairline mb-12" />
-          <h2 className="display-md text-[var(--ink)] mb-8">Find Me Online</h2>
+          <h2 className="display-md text-[var(--ink)] mb-8 animate-fade-in">Find Me Online</h2>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
             {socialLinks.map((link, index) => (
               <a
@@ -155,8 +178,7 @@ export default function Contact() {
                 href={link.href}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group border border-[var(--hairline)] rounded-[var(--rounded-lg)] p-6 text-center hover:bg-[var(--surface-soft)] transition-colors animate-scale-in-scroll"
-                style={{ animationDelay: `${index * 100}ms` }}
+                className="group border border-[var(--hairline)] rounded-[var(--rounded-lg)] p-6 text-center hover:bg-[var(--surface-soft)] transition-colors"
               >
                 <div className="text-3xl mb-3 flex justify-center text-[var(--ink)]">{link.icon}</div>
                 <h3 className="font-medium text-[var(--ink)] mb-2 group-hover:text-[var(--muted)] transition-colors">
@@ -169,9 +191,9 @@ export default function Contact() {
         </div>
 
         {/* Contact Form */}
-        <div className="animate-on-scroll">
+        <div>
           <hr className="hairline mb-12" />
-          <h2 className="display-md text-[var(--ink)] mb-6">Send a Message</h2>
+          <h2 className="display-md text-[var(--ink)] my-6 animate-fade-in">Send a Message</h2>
           <div className="product-mockup-card">
             <form className="space-y-6">
               <div className="grid md:grid-cols-2 gap-6">

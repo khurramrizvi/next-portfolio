@@ -96,26 +96,49 @@ export default function Projects() {
   return (
     <div className="min-h-screen bg-[var(--canvas)]">
       <ScrollAnimations />
-      <div className="max-w-5xl mx-auto responsive-padding-x section-padding">
-        {/* Header */}
-        <div className="mb-16">
-          <h1 className="display-lg text-[var(--ink)] mb-6 animate-slide-up">
-            Projects
-          </h1>
-          <p className="text-xl text-[var(--body)] max-w-3xl leading-relaxed animate-fade-in-scroll">
-            A showcase of products I&apos;ve built and delivered, demonstrating my ability to
-            lead technical teams and create impactful solutions.
-          </p>
+
+      {/* Hero Section */}
+      <section className="section-padding responsive-padding-x">
+        <div className="max-w-4xl mx-auto">
+          <div className="animate-fade-in">
+            <h1 className="display-xl text-[var(--ink)] my-6">
+              Projects
+            </h1>
+            <h2 className="display-lg text-[var(--body)] my-8">
+              Products I&apos;ve Built &amp; Delivered
+            </h2>
+          </div>
+
+          <div className="animate-fade-in animate-delay-200">
+            <p className="text-xl text-[var(--body)] max-w-2xl leading-relaxed my-10">
+              A showcase of products I&apos;ve built and delivered, demonstrating my ability to
+              lead technical teams and create impactful solutions.
+            </p>
+          </div>
+
+          <div className="animate-fade-in animate-delay-400 flex items-center gap-4">
+            <a href="/contact" className="btn btn-primary">
+              Get In Touch
+            </a>
+            <a href="/about" className="btn btn-secondary">
+              About Me
+            </a>
+          </div>
         </div>
+      </section>
+
+      <hr className="hairline mx-auto" />
+
+      <div className="max-w-5xl mx-auto responsive-padding-x section-padding">
 
         {/* Projects */}
         <div className="space-y-12">
-          {projects.map((project) => (
+          {projects.map((project, index) => (
             <div key={project.id} className="animate-on-scroll">
-              <hr className="hairline mb-12" />
+              {index !== 0 && <hr className="hairline my-12"/>}
               <div className="grid md:grid-cols-5 gap-8">
                 <div className="md:col-span-2">
-                  <div className="flex items-start justify-between mb-3">
+                  <div className="flex items-start justify-between my-6">
                     <h2 className="display-sm text-[var(--ink)]">{project.title}</h2>
                     <span className={`status-badge ${
                       project.status === 'Completed' ? 'status-badge-completed' : 'status-badge-development'
@@ -123,7 +146,7 @@ export default function Projects() {
                       {project.status}
                     </span>
                   </div>
-                  <p className="text-[var(--body)] mb-4">{project.description}</p>
+                  <p className="text-[var(--body)] my-4">{project.description}</p>
                   <div className="space-y-1 text-sm text-[var(--muted)]">
                     <p><span className="font-medium text-[var(--ink)]">Role:</span> {project.role}</p>
                     <p><span className="font-medium text-[var(--ink)]">Company:</span> {project.company}</p>
@@ -131,12 +154,12 @@ export default function Projects() {
                 </div>
 
                 <div className="md:col-span-3">
-                  <p className="text-[var(--body)] leading-relaxed mb-6">
+                  <p className="text-[var(--body)] leading-relaxed my-6">
                     {project.longDescription}
                   </p>
 
-                  <div className="mb-6">
-                    <h3 className="text-sm font-medium text-[var(--ink)] mb-3">Technologies Used</h3>
+                  <div className="my-6">
+                    <h3 className="text-sm font-medium text-[var(--ink)] my-3">Technologies Used</h3>
                     <div className="flex flex-wrap gap-2">
                       {project.technologies.map((tech, techIndex) => (
                         <span key={techIndex} className="badge-pill">{tech}</span>
@@ -145,7 +168,7 @@ export default function Projects() {
                   </div>
 
                   <div>
-                    <h3 className="text-sm font-medium text-[var(--ink)] mb-3">Key Achievements</h3>
+                    <h3 className="text-sm font-medium text-[var(--ink)] my-3">Key Achievements</h3>
                     <ul className="space-y-2">
                       {project.highlights.map((highlight, highlightIndex) => (
                         <li key={highlightIndex} className="flex items-start gap-2 text-sm text-[var(--body)]">
@@ -163,11 +186,11 @@ export default function Projects() {
 
         {/* CTA - Clay surface-soft band */}
         <div className="mt-16 animate-on-scroll">
-          <hr className="hairline mb-12" />
+          {/* <hr className="hairline my-12" /> */}
           <div className="cta-band">
             <div className="max-w-2xl">
-              <h2 className="display-sm text-[var(--ink)] mb-4">Interested in Working Together?</h2>
-              <p className="text-[var(--body)] mb-6 leading-relaxed">
+              <h2 className="display-sm text-[var(--ink)] my-4">Interested in Working Together?</h2>
+              <p className="text-[var(--body)] my-6 leading-relaxed">
                 I&apos;m always excited to take on new challenges and build products that make a difference.
                 Let&apos;s discuss how we can create something amazing together.
               </p>

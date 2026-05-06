@@ -75,7 +75,7 @@ export default function Home() {
         </div>
       </section>
 
-      <hr className="hairline max-w-4xl mx-auto" />
+      <hr className="hairline mx-auto" />
 
       {/* About Section */}
       <section className="section-padding responsive-padding-x">
@@ -106,7 +106,7 @@ export default function Home() {
         </div>
       </section>
 
-      <hr className="hairline max-w-4xl mx-auto" />
+      <hr className="hairline mx-auto" />
 
       {/* Skills Section — Clay saturated feature cards */}
       <section className="section-padding responsive-padding-x">
@@ -151,7 +151,7 @@ export default function Home() {
         </div>
       </section>
 
-      <hr className="hairline max-w-4xl mx-auto" />
+      <hr className="hairline mx-auto" />
 
       {/* CTA Band — Clay surface-soft band */}
       <section className="section-padding responsive-padding-x">
