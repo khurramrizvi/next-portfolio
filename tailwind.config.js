@@ -32,14 +32,18 @@ module.exports = {
         surface: {
           DEFAULT: 'var(--surface-soft)',
           card: 'var(--surface-card)',
-          'cream-strong': 'var(--surface-cream-strong)',
+          strong: 'var(--surface-strong)',
           dark: 'var(--surface-dark)',
           'dark-elevated': 'var(--surface-dark-elevated)',
-          'dark-soft': 'var(--surface-dark-soft)',
         },
-        accent: {
-          teal: 'var(--accent-teal)',
-          amber: 'var(--accent-amber)',
+        brand: {
+          pink: 'var(--brand-pink)',
+          teal: 'var(--brand-teal)',
+          lavender: 'var(--brand-lavender)',
+          peach: 'var(--brand-peach)',
+          ochre: 'var(--brand-ochre)',
+          mint: 'var(--brand-mint)',
+          coral: 'var(--brand-coral)',
         },
         semantic: {
           success: 'var(--success)',
@@ -53,9 +57,9 @@ module.exports = {
         },
       },
       fontFamily: {
-        'display': ['Cormorant Garamond', 'Times New Roman', 'serif'],
+        'display': ['Inter', 'sans-serif'],
         'sans': ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'Helvetica Neue', 'Arial', 'sans-serif'],
-        'mono': ['JetBrains Mono', 'ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', 'Liberation Mono', 'Courier New', 'monospace'],
+        'mono': ['ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', 'Liberation Mono', 'Courier New', 'monospace'],
       },
       fontSize: {
         'xs': 'var(--font-size-xs)',

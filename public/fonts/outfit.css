@@ -1,13 +1,12 @@
-/* Typography Stack */
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+/* Typography Stack — Clay Design System */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
 
 :root {
-  --display-font-stack: 
-    'Cormorant Garamond',
-    'Times New Roman',
-    serif;
-  
-  --body-font-stack: 
+  --display-font-stack:
+    'Inter',
+    sans-serif;
+
+  --body-font-stack:
     'Inter',
     -apple-system,
     BlinkMacSystemFont,
@@ -16,9 +15,8 @@
     'Helvetica Neue',
     Arial,
     sans-serif;
-  
+
   --code-font-stack:
-    'JetBrains Mono',
     'ui-monospace',
     'SFMono-Regular',
     'Menlo',
@@ -38,5 +36,5 @@ body {
 
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--display-font-stack);
-  font-weight: 400;
+  font-weight: 500;
 }

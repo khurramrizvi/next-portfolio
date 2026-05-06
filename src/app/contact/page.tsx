@@ -88,7 +88,7 @@ export default function Contact() {
 
         {/* Info Cards */}
         <div className="grid md:grid-cols-2 gap-6 mb-12 animate-group">
-          <div className="bg-[var(--surface-card)] rounded-[var(--rounded-lg)] p-8 animate-stagger">
+          <div className="testimonial-card animate-stagger">
             <h2 className="display-sm text-[var(--ink)] mb-6">Get In Touch</h2>
             <div className="space-y-4 text-[var(--body)] leading-relaxed">
               <p>
@@ -99,30 +99,30 @@ export default function Contact() {
               <p>I&apos;m particularly interested in:</p>
               <ul className="space-y-2">
                 <li className="flex items-start gap-2">
-                  <span className="w-1.5 h-1.5 bg-[var(--primary)] rounded-full mt-2 flex-shrink-0"></span>
+                  <span className="w-1.5 h-1.5 bg-[var(--ink)] rounded-full mt-2 flex-shrink-0"></span>
                   Product management opportunities
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="w-1.5 h-1.5 bg-[var(--primary)] rounded-full mt-2 flex-shrink-0"></span>
+                  <span className="w-1.5 h-1.5 bg-[var(--ink)] rounded-full mt-2 flex-shrink-0"></span>
                   Technical leadership roles
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="w-1.5 h-1.5 bg-[var(--primary)] rounded-full mt-2 flex-shrink-0"></span>
+                  <span className="w-1.5 h-1.5 bg-[var(--ink)] rounded-full mt-2 flex-shrink-0"></span>
                   Innovative product development projects
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="w-1.5 h-1.5 bg-[var(--primary)] rounded-full mt-2 flex-shrink-0"></span>
+                  <span className="w-1.5 h-1.5 bg-[var(--ink)] rounded-full mt-2 flex-shrink-0"></span>
                   Consulting on mobile and web applications
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="w-1.5 h-1.5 bg-[var(--primary)] rounded-full mt-2 flex-shrink-0"></span>
+                  <span className="w-1.5 h-1.5 bg-[var(--ink)] rounded-full mt-2 flex-shrink-0"></span>
                   Speaking at tech events and conferences
                 </li>
               </ul>
             </div>
           </div>
 
-          <div className="bg-[var(--surface-card)] rounded-[var(--rounded-lg)] p-8 animate-stagger">
+          <div className="testimonial-card animate-stagger">
             <h2 className="display-sm text-[var(--ink)] mb-6">Current Status</h2>
             <div className="space-y-4 text-[var(--body)] leading-relaxed">
               <div className="flex items-center gap-3">
@@ -172,7 +172,7 @@ export default function Contact() {
         <div className="animate-on-scroll">
           <hr className="hairline mb-12" />
           <h2 className="display-md text-[var(--ink)] mb-6">Send a Message</h2>
-          <div className="border border-[var(--hairline)] rounded-[var(--rounded-lg)] p-8">
+          <div className="product-mockup-card">
             <form className="space-y-6">
               <div className="grid md:grid-cols-2 gap-6">
                 <div>
@@ -183,8 +183,9 @@ export default function Contact() {
                     type="text"
                     id="name"
                     name="name"
-                    className="w-full px-4 py-3 border border-[var(--hairline)] rounded-[var(--rounded-md)] focus:outline-none focus:border-[var(--primary)] bg-[var(--canvas)] text-[var(--ink)] placeholder:text-[var(--muted-soft)]"
+                    className="w-full px-4 py-3 border border-[var(--hairline)] rounded-[var(--rounded-md)] focus:outline-none focus:border-[var(--ink)] bg-[var(--canvas)] text-[var(--ink)] placeholder:text-[var(--muted-soft)]"
                     placeholder="Your name"
+                    style={{ height: '44px' }}
                   />
                 </div>
                 <div>
@@ -195,8 +196,9 @@ export default function Contact() {
                     type="email"
                     id="email"
                     name="email"
-                    className="w-full px-4 py-3 border border-[var(--hairline)] rounded-[var(--rounded-md)] focus:outline-none focus:border-[var(--primary)] bg-[var(--canvas)] text-[var(--ink)] placeholder:text-[var(--muted-soft)]"
+                    className="w-full px-4 py-3 border border-[var(--hairline)] rounded-[var(--rounded-md)] focus:outline-none focus:border-[var(--ink)] bg-[var(--canvas)] text-[var(--ink)] placeholder:text-[var(--muted-soft)]"
                     placeholder="your.email@example.com"
+                    style={{ height: '44px' }}
                   />
                 </div>
               </div>
@@ -208,8 +210,9 @@ export default function Contact() {
                   type="text"
                   id="subject"
                   name="subject"
-                  className="w-full px-4 py-3 border border-[var(--hairline)] rounded-[var(--rounded-md)] focus:outline-none focus:border-[var(--primary)] bg-[var(--canvas)] text-[var(--ink)] placeholder:text-[var(--muted-soft)]"
-                  placeholder="What's this about?"
+                  className="w-full px-4 py-3 border border-[var(--hairline)] rounded-[var(--rounded-md)] focus:outline-none focus:border-[var(--ink)] bg-[var(--canvas)] text-[var(--ink)] placeholder:text-[var(--muted-soft)]"
+                  placeholder="What&apos;s this about?"
+                  style={{ height: '44px' }}
                 />
               </div>
               <div>
@@ -220,7 +223,7 @@ export default function Contact() {
                   id="message"
                   name="message"
                   rows={6}
-                  className="w-full px-4 py-3 border border-[var(--hairline)] rounded-[var(--rounded-md)] focus:outline-none focus:border-[var(--primary)] bg-[var(--canvas)] text-[var(--ink)] placeholder:text-[var(--muted-soft)]"
+                  className="w-full px-4 py-3 border border-[var(--hairline)] rounded-[var(--rounded-md)] focus:outline-none focus:border-[var(--ink)] bg-[var(--canvas)] text-[var(--ink)] placeholder:text-[var(--muted-soft)]"
                   placeholder="Tell me about your project or opportunity..."
                 ></textarea>
               </div>

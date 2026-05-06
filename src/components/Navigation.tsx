@@ -16,12 +16,12 @@ const Navigation = () => {
   ];
 
   return (
-    <nav className="fixed top-0 left-0 right-0 bg-[var(--canvas)]/90 backdrop-blur-xl border-b border-[var(--hairline)] z-50">
-      <div className="max-w-5xl mx-auto responsive-padding-x py-3">
-        <div className="flex justify-between items-center">
+    <nav className="fixed top-0 left-0 right-0 bg-[var(--canvas)]/90 backdrop-blur-xl border-b border-[var(--hairline)] z-50" style={{ height: '64px' }}>
+      <div className="max-w-5xl mx-auto responsive-padding-x h-full">
+        <div className="flex justify-between items-center h-full">
           {/* Logo/Brand */}
           <Link href="/" className="flex items-center gap-3 group transition-all duration-normal hover:opacity-80">
-            <span className="text-lg text-[var(--primary)] font-medium" style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: '22px', lineHeight: 1 }}>
+            <span className="text-lg text-[var(--ink)] font-medium" style={{ fontFamily: "'Inter', sans-serif", fontSize: '18px', fontWeight: 600, lineHeight: 1.3, letterSpacing: '-0.3px' }}>
               Khurram Rizvi
             </span>
           </Link>

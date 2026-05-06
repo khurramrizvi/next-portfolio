@@ -45,21 +45,21 @@ export default function Home() {
     <div className="min-h-screen bg-[var(--canvas)]">
       <ScrollAnimations />
 
-      {/* Hero Section - Editorial style */}
+      {/* Hero Section — Clay editorial hero */}
       <section className="section-padding responsive-padding-x">
         <div className="max-w-4xl mx-auto">
           <div className="animate-fade-in">
             <h1 className="display-xl text-[var(--ink)] mb-6">
               Product Manager
-              <span className="block display-lg text-[var(--body)] mt-4">
-                & Software Engineer
-              </span>
             </h1>
+            <h2 className="display-lg text-[var(--body)] mb-8">
+              &amp; Software Engineer
+            </h2>
           </div>
 
           <div className="animate-fade-in animate-delay-200">
-            <p className="text-xl text-[var(--body)] max-w-2xl leading-relaxed mb-8">
-              7+ years of experience in tech, delivering products from concept to launch.
+            <p className="text-xl text-[var(--body)] max-w-2xl leading-relaxed mb-10">
+              7+ years delivering products from concept to launch.
               Recently promoted to Product Manager with a strong technical foundation.
             </p>
           </div>
@@ -108,39 +108,42 @@ export default function Home() {
 
       <hr className="hairline max-w-4xl mx-auto" />
 
-      {/* Skills Section - Feature Cards */}
+      {/* Skills Section — Clay saturated feature cards */}
       <section className="section-padding responsive-padding-x">
         <div className="max-w-4xl mx-auto">
           <div className="space-y-12">
             <h2 className="display-md text-[var(--ink)] animate-slide-up">Skills</h2>
 
             <div className="grid md:grid-cols-3 gap-6 animate-on-scroll">
-              <div className="skill-card" tabIndex={0}>
-                <h3 className="skill-card-title">Mobile & Web Development</h3>
-                <p className="skill-card-description">Cross-platform development with Flutter and modern web technologies</p>
-                <div className="skill-card-tags">
-                  <span className="skill-card-tag">Flutter</span>
-                  <span className="skill-card-tag">Mobile Apps</span>
-                  <span className="skill-card-tag">Web Apps</span>
+              {/* Pink card — mobile & web dev */}
+              <div className="feature-card feature-card-pink" tabIndex={0}>
+                <h3 className="feature-card-title">Mobile & Web Development</h3>
+                <p className="feature-card-description">Cross-platform development with Flutter and modern web technologies</p>
+                <div className="feature-card-tags">
+                  <span className="feature-card-tag">Flutter</span>
+                  <span className="feature-card-tag">Mobile Apps</span>
+                  <span className="feature-card-tag">Web Apps</span>
                 </div>
               </div>
 
-              <div className="skill-card" tabIndex={0}>
-                <h3 className="skill-card-title">Full-Stack Development</h3>
-                <p className="skill-card-description">Frontend expertise with React/NextJS and backend development experience</p>
-                <div className="skill-card-tags">
-                  <span className="skill-card-tag">React</span>
-                  <span className="skill-card-tag">NextJS</span>
-                  <span className="skill-card-tag">Backend</span>
+              {/* Lavender card — full-stack */}
+              <div className="feature-card feature-card-lavender" tabIndex={0}>
+                <h3 className="feature-card-title">Full-Stack Development</h3>
+                <p className="feature-card-description">Frontend expertise with React/NextJS and backend development experience</p>
+                <div className="feature-card-tags">
+                  <span className="feature-card-tag">React</span>
+                  <span className="feature-card-tag">NextJS</span>
+                  <span className="feature-card-tag">Backend</span>
                 </div>
               </div>
 
-              <div className="skill-card" tabIndex={0}>
-                <h3 className="skill-card-title">Product & Strategy</h3>
-                <p className="skill-card-description">Product management and strategic thinking</p>
-                <div className="skill-card-tags">
-                  <span className="skill-card-tag">Product Strategy</span>
-                  <span className="skill-card-tag">Leadership</span>
+              {/* Peach card — product */}
+              <div className="feature-card feature-card-peach" tabIndex={0}>
+                <h3 className="feature-card-title">Product & Strategy</h3>
+                <p className="feature-card-description">Product management and strategic thinking</p>
+                <div className="feature-card-tags">
+                  <span className="feature-card-tag">Product Strategy</span>
+                  <span className="feature-card-tag">Leadership</span>
                 </div>
               </div>
             </div>
@@ -150,19 +153,19 @@ export default function Home() {
 
       <hr className="hairline max-w-4xl mx-auto" />
 
-      {/* CTA Band */}
+      {/* CTA Band — Clay surface-soft band */}
       <section className="section-padding responsive-padding-x">
         <div className="max-w-4xl mx-auto">
           <div className="cta-band text-center animate-on-scroll">
-            <h2 className="display-sm text-[var(--on-primary)] mb-4">
+            <h2 className="display-sm text-[var(--ink)] mb-4">
               Let&apos;s build something together
             </h2>
-            <p className="text-[var(--on-primary)] opacity-90 mb-6 max-w-lg mx-auto">
+            <p className="text-[var(--body)] mb-8 max-w-lg mx-auto">
               I&apos;m always open to discussing new opportunities and innovative projects.
             </p>
             <Link
               href="/contact"
-              className="btn bg-white text-[var(--primary)] hover:bg-[var(--surface-soft)] border-none font-medium"
+              className="btn btn-primary"
             >
               Get In Touch
             </Link>

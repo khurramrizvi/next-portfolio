@@ -136,23 +136,23 @@ export default function About() {
             <div className="animate-stagger">
               <h3 className="text-lg font-medium text-[var(--ink)] mb-4">Technical Skills</h3>
               <div className="flex flex-wrap gap-2">
-                <span className="skill-card-tag">Flutter</span>
-                <span className="skill-card-tag">React</span>
-                <span className="skill-card-tag">NextJS</span>
-                <span className="skill-card-tag">Mobile Development</span>
-                <span className="skill-card-tag">Web Development</span>
-                <span className="skill-card-tag">Backend Development</span>
+                <span className="badge-pill">Flutter</span>
+                <span className="badge-pill">React</span>
+                <span className="badge-pill">NextJS</span>
+                <span className="badge-pill">Mobile Development</span>
+                <span className="badge-pill">Web Development</span>
+                <span className="badge-pill">Backend Development</span>
               </div>
             </div>
 
             <div className="animate-stagger">
               <h3 className="text-lg font-medium text-[var(--ink)] mb-4">Product Skills</h3>
               <div className="flex flex-wrap gap-2">
-                <span className="skill-card-tag">Product Strategy</span>
-                <span className="skill-card-tag">User Experience</span>
-                <span className="skill-card-tag">Project Delivery</span>
-                <span className="skill-card-tag">Team Leadership</span>
-                <span className="skill-card-tag">Cross-functional Collaboration</span>
+                <span className="badge-pill">Product Strategy</span>
+                <span className="badge-pill">User Experience</span>
+                <span className="badge-pill">Project Delivery</span>
+                <span className="badge-pill">Team Leadership</span>
+                <span className="badge-pill">Cross-functional Collaboration</span>
               </div>
             </div>
           </div>

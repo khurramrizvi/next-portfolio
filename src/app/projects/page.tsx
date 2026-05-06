@@ -110,7 +110,7 @@ export default function Projects() {
 
         {/* Projects */}
         <div className="space-y-12">
-          {projects.map((project, index) => (
+          {projects.map((project) => (
             <div key={project.id} className="animate-on-scroll">
               <hr className="hairline mb-12" />
               <div className="grid md:grid-cols-5 gap-8">
@@ -149,7 +149,7 @@ export default function Projects() {
                     <ul className="space-y-2">
                       {project.highlights.map((highlight, highlightIndex) => (
                         <li key={highlightIndex} className="flex items-start gap-2 text-sm text-[var(--body)]">
-                          <span className="w-1.5 h-1.5 bg-[var(--primary)] rounded-full mt-2 flex-shrink-0"></span>
+                          <span className="w-1.5 h-1.5 bg-[var(--ink)] rounded-full mt-2 flex-shrink-0"></span>
                           {highlight}
                         </li>
                       ))}
@@ -161,18 +161,20 @@ export default function Projects() {
           ))}
         </div>
 
-        {/* CTA */}
+        {/* CTA - Clay surface-soft band */}
         <div className="mt-16 animate-on-scroll">
           <hr className="hairline mb-12" />
-          <div className="max-w-2xl">
-            <h2 className="display-sm text-[var(--ink)] mb-4">Interested in Working Together?</h2>
-            <p className="text-[var(--body)] mb-6 leading-relaxed">
-              I&apos;m always excited to take on new challenges and build products that make a difference.
-              Let&apos;s discuss how we can create something amazing together.
-            </p>
-            <a href="/contact" className="btn btn-primary">
-              Get In Touch
-            </a>
+          <div className="cta-band">
+            <div className="max-w-2xl">
+              <h2 className="display-sm text-[var(--ink)] mb-4">Interested in Working Together?</h2>
+              <p className="text-[var(--body)] mb-6 leading-relaxed">
+                I&apos;m always excited to take on new challenges and build products that make a difference.
+                Let&apos;s discuss how we can create something amazing together.
+              </p>
+              <a href="/contact" className="btn btn-primary">
+                Get In Touch
+              </a>
+            </div>
           </div>
         </div>
       </div>
